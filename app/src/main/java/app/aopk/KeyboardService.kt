@@ -128,7 +128,7 @@ class KeyboardService : InputMethodService() {
 
     private fun symbolRows(): List<View> = listOf(
         row("1234567890".map { letter(it.toString()) }),
-        row("@#$_&-+()/".map { letter(it.toString()) }),
+        row("@#\$_&-+()/".map { letter(it.toString()) }),
         row(
             listOf(fn("=\\<", 1.5f, funcStyle, 18f) { type("=") }) +
                 "*\"':;!?".map { letter(it.toString()) } +
