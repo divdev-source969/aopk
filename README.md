@@ -1,31 +1,15 @@
-# AOPK: Android Open Source Keyboard
+# AOPK
 
-A Gboard-style keyboard for Android 11 and up, with a frosted-glass look.
+Android open source keyboard, a fork of [FlorisBoard](https://github.com/florisboard/florisboard) (Apache-2.0).
+Original copyright: The FlorisBoard Contributors. See `LICENSE` and `NOTICE`.
 
-## Features
+## Build
 
-- Letters in four layouts: English QWERTY, French AZERTY, German QWERTZ, Spanish (ñ). Tap the 🌐 key to switch. Your choice is remembered.
-- Swipe typing: drag across the letters of a word. Uses a built-in word list (English and French for now).
-- Symbols page (`?123` / `ABC`), comma, period, and an enter key that changes to Go, Search, Send, Done, or Next.
-- Shift: tap once for one capital, double-tap to lock.
-- Auto-capitalise at the start of a field and after `. `, `! `, `? `.
-- Hold backspace to repeat. Haptic tap feedback, keys squish on press.
+The GitHub Actions workflow builds `AOPK.apk` on every push. Download it from the run's **AOPK-apk** artifact.
+Pushing a tag like `v1.0` also attaches the APK to a Release.
 
-## Not in this version
-
-- Full dictionary for swipe typing (the built-in list is small).
-- Accent long-press (é, è, ü, and so on). German and Spanish have no swipe word list yet.
-- Word suggestions, emoji, and voice typing.
+Locally: `./gradlew assembleDebug`.
 
 ## Install
 
-1. Get `AOPK.apk` from the **Actions** tab (artifact `AOPK-apk`), or from a Release for tags `v*`.
-2. Install it, open AOPK, tap **Enable AOPK**, switch it on, then tap **Switch keyboard** and pick AOPK.
-
-## Blur
-
-Real background blur needs Android 12+. On Android 11 the keyboard uses a translucent glass gradient instead.
-
-## Build locally
-
-JDK 17 and the Android SDK are needed. Run `gradle assembleRelease`. The APK lands in `app/build/outputs/apk/release/`.
+Open the app, enable the AOPK keyboard in system settings, then select it as the current keyboard.

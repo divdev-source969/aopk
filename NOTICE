@@ -1,0 +1,5 @@
+AOPK is a fork of FlorisBoard (https://github.com/florisboard/florisboard),
+Copyright (C) 2022-2025 The FlorisBoard Contributors, licensed under the
+Apache License, Version 2.0. See LICENSE.
+
+Changes in AOPK: application ID and name, CI workflow, and UI/theme changes.
