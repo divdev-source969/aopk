@@ -35,8 +35,8 @@ val FlorisImeThemeBaseStyle = SnyggStylesheet.v2 {
         "--primary-variant" to rgbaColor(56, 142, 60)
         "--secondary" to rgbaColor(245, 124, 0)
         "--secondary-variant" to rgbaColor(230, 81, 0)
-        "--background" to rgbaColor(33, 33, 33)
-        "--background-variant" to rgbaColor(44, 44, 44)
+        "--background" to rgbaColor(33, 33, 33, 0.62f)
+        "--background-variant" to rgbaColor(44, 44, 44, 0.70f)
         "--surface" to rgbaColor(66, 66, 66)
         "--surface-variant" to rgbaColor(97, 97, 97)
 

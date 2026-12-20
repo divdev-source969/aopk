@@ -311,8 +311,21 @@ class FlorisImeService : LifecycleInputMethodService() {
         registerReceiver(wallpaperChangeReceiver, IntentFilter(Intent.ACTION_WALLPAPER_CHANGED))
     }
 
+    /** Frosted-glass keyboard: transparent window with a background blur behind it (Android 12+). */
+    private fun applyGlassWindow() {
+        val w = window.window ?: return
+        w.setBackgroundDrawable(android.graphics.drawable.ColorDrawable(android.graphics.Color.TRANSPARENT))
+        if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.S) {
+            try {
+                w.setBackgroundBlurRadius((24 * resources.displayMetrics.density).toInt())
+            } catch (_: Exception) {
+            }
+        }
+    }
+
     override fun onCreateInputView(): View? {
         super.installViewTreeOwners()
+        applyGlassWindow()
         val content = window.window!!.findViewById<ViewGroup>(android.R.id.content)
         content.addView(ImeRootView(this))
         // Disable the default input view placement
