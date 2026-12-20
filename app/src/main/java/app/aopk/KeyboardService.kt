@@ -54,37 +54,46 @@ class KeyboardService : InputMethodService() {
 
     private val currentLang get() = LANGS[layoutIndex]
 
-    private val letterStyle = Style(argb(0x40FFFFFFL), argb(0xFFFFFFFFL))
-    private val funcStyle = Style(argb(0x2E7FE3D8L), argb(0xFF9CF0E4L))
-    private val enterStyle = Style(argb(0xFF6C7BFFL), argb(0xFFFFFFFFL))
-
-    override fun onCreate() {
-        super.onCreate()
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
-            window.window?.let {
-                it.setBackgroundDrawableResource(android.R.color.transparent)
-                it.setBackgroundBlurRadius(dp(24))
-            }
-        }
-    }
+    // Gboard dark palette.
+    private val letterStyle = Style(argb(0xFF3C4043L), argb(0xFFE8EAEDL))
+    private val funcStyle = Style(argb(0xFF2A2D31L), argb(0xFFE8EAEDL))
+    private val enterStyle = Style(argb(0xFF8AB4F8L), argb(0xFF1A1C1FL))
 
     override fun onCreateInputView(): View {
-        layoutIndex = prefs.getInt("layout", 0).coerceIn(0, LANGS.size - 1)
+        layoutIndex = try {
+            prefs.getInt("layout", 0).coerceIn(0, LANGS.size - 1)
+        } catch (_: Exception) {
+            0
+        }
         val r = dp(18).toFloat()
         root = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
             setPadding(dp(4), dp(10), dp(4), dp(8))
+            // Translucent so the window blur (Android 12+) shows through the keyboard.
             background = GradientDrawable(
                 GradientDrawable.Orientation.TOP_BOTTOM,
-                intArrayOf(argb(0xB3121A36L), argb(0xE6080B18L)),
+                intArrayOf(argb(0xE61F2124L), argb(0xF01A1C1FL)),
             ).apply { cornerRadii = floatArrayOf(r, r, r, r, 0f, 0f, 0f, 0f) }
             setOnTouchListener { _, e ->
                 onTouch(e)
                 true
             }
         }
-        rebuild()
+        // Never let a layout problem crash the keyboard: show an empty panel and log instead.
+        try {
+            applyWindowBlur()
+            rebuild()
+        } catch (ex: Exception) {
+            android.util.Log.e("AOPK", "Keyboard layout failed", ex)
+        }
         return root
+    }
+
+    private fun applyWindowBlur() {
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.S) return
+        val w = window?.window ?: return
+        w.setBackgroundDrawable(android.graphics.drawable.ColorDrawable(android.graphics.Color.TRANSPARENT))
+        w.setBackgroundBlurRadius(dp(24))
     }
 
     override fun onStartInputView(info: EditorInfo?, restarting: Boolean) {
@@ -175,7 +184,7 @@ class KeyboardService : InputMethodService() {
             textSize = textSp
             setTextColor(style.text)
             background = GradientDrawable().apply {
-                cornerRadius = dp(10).toFloat()
+                cornerRadius = dp(8).toFloat()
                 setColor(style.fill)
             }
             layoutParams = LinearLayout.LayoutParams(0, dp(50), weight).apply {
