@@ -4,15 +4,18 @@ A Gboard-style keyboard for Android 11 and up, with a frosted-glass look.
 
 ## Features
 
-- QWERTY letters, symbols page (`?123` / `ABC`), comma, space, period, and context-aware enter key (Go, Search, Send, Done, Next).
+- Letters in four layouts: English QWERTY, French AZERTY, German QWERTZ, Spanish (ñ). Tap the 🌐 key to switch. Your choice is remembered.
+- Swipe typing: drag across the letters of a word. Uses a built-in word list (English and French for now).
+- Symbols page (`?123` / `ABC`), comma, period, and an enter key that changes to Go, Search, Send, Done, or Next.
 - Shift: tap once for one capital, double-tap to lock.
 - Auto-capitalise at the start of a field and after `. `, `! `, `? `.
-- Hold backspace to repeat.
-- Haptic tap feedback, keys squish on press.
+- Hold backspace to repeat. Haptic tap feedback, keys squish on press.
 
 ## Not in this version
 
-Word suggestions, swipe typing, emoji, and voice typing. These are the next things to add.
+- Full dictionary for swipe typing (the built-in list is small).
+- Accent long-press (é, è, ü, and so on). German and Spanish have no swipe word list yet.
+- Word suggestions, emoji, and voice typing.
 
 ## Install
 
