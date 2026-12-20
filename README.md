@@ -1,15 +1,16 @@
 # AOPK
 
-Android open source keyboard, a fork of [FlorisBoard](https://github.com/florisboard/florisboard) (Apache-2.0).
-Original copyright: The FlorisBoard Contributors. See `LICENSE` and `NOTICE`.
+A frosted-glass keyboard for Android, forked from [OpenBoard](https://github.com/openboard-team/openboard) (GPL-3.0).
+See `LICENSE` and `NOTICE`.
+
+## Look
+
+- Translucent graphite panel and translucent glass keys (dark theme).
+- Real background blur on Android 12 and up. On Android 11 the frosted look comes from the translucent panel and glass keys only.
 
 ## Build
 
 The GitHub Actions workflow builds `AOPK.apk` on every push. Download it from the run's **AOPK-apk** artifact.
-Pushing a tag like `v1.0` also attaches the APK to a Release.
+Tagging `v1.0` also attaches the APK to a Release.
 
 Locally: `./gradlew assembleDebug`.
-
-## Install
-
-Open the app, enable the AOPK keyboard in system settings, then select it as the current keyboard.

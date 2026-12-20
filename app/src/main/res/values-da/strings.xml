@@ -1,485 +1,234 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
-    <string name="app_name">FlorisBoard</string>
-    <string name="key__phone_pause" comment="Label for the Pause key in the telephone keyboard layout">Pausér</string>
-    <string name="key__phone_wait" comment="Label for the Wait key in the telephone keyboard layout">Vent</string>
-    <string name="key_popup__threedots_alt" comment="Content description for the three-dots icon in a key popup">Treprik-ikon. Hvis synligt, indikerer flere tilgængelige tegn ved langt tryk.</string>
-    <!-- One-handed strings -->
-    <string name="one_handed__close_btn_content_description" comment="Content description for the one-handed close button">Luk enkelthåndstilstand.</string>
-    <string name="one_handed__move_start_btn_content_description" comment="Content description for the one-handed move to left button">Flyt tastatur til venstre.</string>
-    <string name="one_handed__move_end_btn_content_description" comment="Content description for the one-handed move to right button">Flyt tastatur til højre.</string>
-    <!-- Media strings -->
-    <string name="settings__media__title">Emojier</string>
-    <string name="media__tab__emojis" comment="Tab description for emojis in the media UI">Emojier</string>
-    <string name="media__tab__emoticons" comment="Tab description for emoticons in the media UI">Humørikoner</string>
-    <string name="media__tab__kaomoji" comment="Tab description for kaomoji in the media UI">Teksttegn-emoji</string>
-    <string name="prefs__media__emoji_preferred_skin_tone">Foretrukken emoji-hudfarve</string>
-    <string name="prefs__media__emoji_preferred_hair_style">Foretrukken emoji-frisure</string>
-    <string name="prefs__media__emoji_history__title" comment="Preference group title">Emoji-historik</string>
-    <string name="prefs__media__emoji_history_enabled" comment="Preference title">Aktivér emoji-historik</string>
-    <string name="prefs__media__emoji_history_enabled__summary" comment="Preference summary">Bibehold nyligt brugte emojier til hurtig adgang</string>
-    <string name="prefs__media__emoji_history_pinned_update_strategy" comment="Preference title">Opdateringsstrategi (fastgjort)</string>
-    <string name="prefs__media__emoji_history_recent_update_strategy" comment="Preference title">Opdateringsstrategi (seneste)</string>
-    <string name="prefs__media__emoji_history_max_size">Maks. antal emner gemt</string>
-    <string name="prefs__media__emoji_history_pinned_reset">Nulstil fastgjorte emojier</string>
-    <string name="prefs__media__emoji_history_reset">Nulstil seneste emojier</string>
-    <string name="prefs__media__emoji_suggestion__title" comment="Preference group title">Emoji-forslag</string>
-    <string name="prefs__media__emoji_suggestion_enabled" comment="Preference title">Aktivér emoji-forslag</string>
-    <string name="prefs__media__emoji_suggestion_enabled__summary" comment="Preference summary">Giv emoji-forslag under skrivning</string>
-    <string name="prefs__media__emoji_suggestion_type" comment="Preference title">Udløsertype</string>
-    <string name="prefs__media__emoji_suggestion_update_history" comment="Preference title">Opdatere emoji-historik</string>
-    <string name="prefs__media__emoji_suggestion_update_history__summary" comment="Preference summary">Accepterede emoji-forslag føjes til emoji-historikken</string>
-    <string name="prefs__media__emoji_suggestion_candidate_show_name" comment="Preference title">Vis emoji-navn</string>
-    <string name="prefs__media__emoji_suggestion_candidate_show_name__summary" comment="Preference summary">Emoji-forslag viser deres navn ved siden af emojien</string>
-    <string name="prefs__media__emoji_suggestion_query_min_length" comment="Preference title">Min. forespørgselslængde</string>
-    <string name="prefs__media__emoji_suggestion_candidate_max_count" comment="Preference title">Maks. mulighedsantal</string>
-    <!-- Emoji strings -->
-    <string name="emoji__category__smileys_emotion" comment="Emoji category name">Smileyer og Humør</string>
-    <string name="emoji__category__people_body" comment="Emoji category name">Personer og Krop</string>
-    <string name="emoji__category__animals_nature" comment="Emoji category name">Dyr og Natur</string>
-    <string name="emoji__category__food_drink" comment="Emoji category name">Mad og Drikke</string>
-    <string name="emoji__category__travel_places" comment="Emoji category name">Rejse og Steder</string>
-    <string name="emoji__category__activities" comment="Emoji category name">Aktiviteter</string>
-    <string name="emoji__category__objects" comment="Emoji category name">Objekter</string>
-    <string name="emoji__category__symbols" comment="Emoji category name">Symboler</string>
-    <string name="emoji__category__flags" comment="Emoji category name">Flag</string>
-    <string name="emoji__history__empty_message" comment="Message if the emoji history is empty">Ingen nyligt brugte emojier fundet. Når der startes med at indtaste emojier, vil de dukke op her.</string>
-    <string name="emoji__history__phone_locked_message" comment="Message to show if phone is locked">Oplås enheden for at tilgå emoji-historikken.</string>
-    <string name="emoji__history__usage_tip" comment="Feature discoverability for actions of emoji history">Tip: Brug langt tryk på emojier i emoji-historikken for at fastgøre/fjerne dem!</string>
-    <string name="emoji__history__removal_success_message" comment="Toast message if user has used the delete action on an emoji in the emoji history">{emoji} fjernet fra emoji-historikken</string>
-    <string name="emoji__history__pinned">Fastgjorte</string>
-    <string name="emoji__history__recent">Seneste</string>
-    <!-- Quick action strings -->
-    <string name="quick_action__arrow_up" comment="Please mind the limited available space for the quick action strings">Pil op</string>
-    <string name="quick_action__arrow_up__tooltip">Udfør pil op</string>
-    <string name="quick_action__arrow_down" comment="Please mind the limited available space for the quick action strings">Pil ned</string>
-    <string name="quick_action__arrow_down__tooltip">Udfør pil ned</string>
-    <string name="quick_action__arrow_left" comment="Please mind the limited available space for the quick action strings">Pil venstre</string>
-    <string name="quick_action__arrow_left__tooltip">Udfør pil venstre</string>
-    <string name="quick_action__arrow_right" comment="Please mind the limited available space for the quick action strings">Pil højre</string>
-    <string name="quick_action__arrow_right__tooltip">Udfør pil højre</string>
-    <string name="quick_action__ime_hide_ui" comment="Please mind the limited available space for the quick action strings">Skjul tastatur</string>
-    <string name="quick_action__ime_hide_ui__tooltip">Udfør skjul tastatur</string>
-    <string name="quick_action__clipboard_clear_primary_clip__tooltip">Udfør ryd primær udklipsholder</string>
-    <string name="quick_action__clipboard_copy" comment="Please mind the limited available space for the quick action strings">Kopiér</string>
-    <string name="quick_action__clipboard_copy__tooltip">Udfør udklipsholderkopiering</string>
-    <string name="quick_action__clipboard_cut" comment="Please mind the limited available space for the quick action strings">Klip</string>
-    <string name="quick_action__clipboard_cut__tooltip">Udfør udklipsholderklip</string>
-    <string name="quick_action__clipboard_paste" comment="Please mind the limited available space for the quick action strings">Indsæt</string>
-    <string name="quick_action__clipboard_paste__tooltip">Udfør udklipsholderindsæt</string>
-    <string name="quick_action__clipboard_select_all" comment="Please mind the limited available space for the quick action strings">Vælg alle</string>
-    <string name="quick_action__clipboard_select_all__tooltip">Udfør udklipsholder vælg alle</string>
-    <string name="quick_action__ime_ui_mode_clipboard__tooltip">Åben udklipsholderhistorik</string>
-    <string name="quick_action__ime_ui_mode_media" comment="Please mind the limited available space for the quick action strings">Emoji</string>
-    <string name="quick_action__ime_ui_mode_media__tooltip">Åbn emoji-panel</string>
-    <string name="quick_action__language_switch" comment="Please mind the limited available space for the quick action strings">Skift sprog</string>
-    <string name="quick_action__language_switch__tooltip">Udfør sprogskift</string>
-    <string name="quick_action__settings__tooltip">Åbn indstillinger</string>
-    <string name="quick_action__undo" comment="Please mind the limited available space for the quick action strings">Fortryd</string>
-    <string name="quick_action__undo__tooltip">Fortryd sidste input</string>
-    <string name="quick_action__redo" comment="Please mind the limited available space for the quick action strings">Gentag</string>
-    <string name="quick_action__redo__tooltip">Gentag sidste input</string>
-    <string name="quick_action__toggle_actions_overflow__tooltip">Vis/skjul flere handlinger</string>
-    <string name="quick_action__toggle_incognito_mode" comment="Please mind the limited available space for the quick action strings">Inkognito</string>
-    <string name="quick_action__toggle_incognito_mode__tooltip">Slå inkognito-tilstand til/fra</string>
-    <string name="quick_action__toggle_autocorrect" comment="Please mind the limited available space for the quick action strings">Stavekontrol</string>
-    <string name="quick_action__toggle_autocorrect__tooltip">Slå stavekontrol til/fra</string>
-    <string name="quick_action__voice_input" comment="Please mind the limited available space for the quick action strings">Stemmeinput</string>
-    <string name="quick_action__voice_input__tooltip" comment="IME stands for Input Method Editor and is indirectly equivalent to 'keyboard'.">Åbn stemmeinput-udbyder</string>
-    <string name="quick_action__one_handed_mode" comment="Please mind the limited available space for the quick action strings">Enhåndet</string>
-    <string name="quick_action__one_handed_mode__tooltip">Enhåndstilstand til/fra</string>
-    <string name="quick_action__drag_marker" comment="This action is only used as a placeholder in the actions editor drag and drop screen and only visible in debug mode">Træk markør</string>
-    <string name="quick_action__drag_marker__tooltip" comment="This action is only used as a placeholder in the actions editor drag and drop screen and only visible in debug mode">Aktuel træk-markør position</string>
-    <string name="quick_action__noop" comment="Noop=no operation; this action is only used as a placeholder in the actions editor drag and drop screen">Ingen</string>
-    <string name="quick_action__noop__tooltip" comment="Noop=no operation; this action is only used as a placeholder in the actions editor drag and drop screen">Ingen handling</string>
-    <string name="quick_actions_overflow__customize_actions_button">Tilpas handlinger</string>
-    <string name="quick_actions_editor__header">Tilpas handlingsrækkefølge</string>
-    <string name="quick_actions_editor__subheader_sticky_action">Klæbrig handling ({n})</string>
-    <string name="quick_actions_editor__subheader_dynamic_actions">Dynamiske handlinger ({n})</string>
-    <string name="quick_actions_editor__subheader_hidden_actions">Skjulte handlinger ({n})</string>
-    <string name="select_subtype_panel__header">Vælg undertype</string>
-    <!-- Incognito mode strings -->
-    <string name="incognito_mode__toast_after_enabled">Inkognitotilstand er nu aktiveret\n\n{app_name} lærer ikke ord fra indtastninger, når denne tilstand er aktiv</string>
-    <string name="incognito_mode__toast_after_disabled">Inkognitotilstand er nu deaktiveret som standard</string>
-    <!-- Settings UI strings -->
-    <string name="settings__title" comment="Title of Settings">Indstillinger</string>
-    <string name="settings__preview_keyboard" comment="Hint for try your setup box">Afprøv opsætningen</string>
-    <string name="settings__help" comment="General label for help buttons in Settings">Hjælp</string>
-    <string name="settings__default" comment="General string which is used when a preference has the default value set">Standard</string>
-    <string name="settings__system_default" comment="General string which is used when a preference has the system default value set">Systemstandard</string>
-    <string name="settings__home__title" comment="Title of the Home screen">Velkommen til {app_name}</string>
-    <string name="settings__home__ime_not_enabled" comment="Error message shown in Home fragment when FlorisBoard is not enabled in the system">FlorisBoard er ikke slået til i systemet og er derfor utilgængelig som inputsmetode i inputvælgeren. Klik her for at løse problemet.</string>
-    <string name="settings__home__ime_not_selected" comment="Warning message shown in Home fragment when FlorisBoard is not selected as the default keyboard">FlorisBoard er ikke valgt som standard inputmetode. Klik her for at løse problemet.</string>
-    <string name="settings__localization__title" comment="Title of languages and Layout screen">Sprog og Layouts</string>
-    <string name="settings__localization__display_language_names_in__label" comment="Label of Display language names in preference">Vis sprognavne i</string>
-    <string name="settings__localization__display_keyboard_labels_in_subtype_language" comment="Label of Display keyboard labels in subtype language preference">Vis tastaturetiketter i undertypesprog</string>
-    <string name="settings__localization__group_subtypes__label" comment="Label of subtypes group">Undertyper</string>
-    <string name="settings__localization__subtype_add_title" comment="Title of subtype dialog when adding a new subtype">Tilføj undertype</string>
-    <string name="settings__localization__language_pack_title" comment="Title of the language pack manager screen for managing installed and custom language packs">Håndtér installerede sprogpakker</string>
-    <string name="settings__localization__language_pack_summary" comment="Summary of preference item for adding a new language pack">Eksperimentelt: Håndtér udvidelse, som tilføjer understøttelse af bestemte sprog (formbaseret kinesisk input p.t.)</string>
-    <string name="settings__localization__subtype_edit_title" comment="Title of subtype dialog when editing an existing subtype">Redigér undertype</string>
-    <string name="settings__localization__subtype_locale" comment="Label for locale dropdown in subtype dialog">Primært sprog</string>
-    <string name="settings__localization__subtype_popup_mapping" comment="Label for popup mapping dropdown in subtype screen">Pop op-kortlægning</string>
-    <string name="settings__localization__subtype_characters_layout" comment="Label for layout dropdown in subtype dialog">Tegnlayout</string>
-    <string name="settings__localization__subtype_suggestion_provider" comment="Label for suggestion provider dropdown in subtype dialog">Forslagsmoter</string>
-    <string name="settings__localization__subtype_symbols_layout" comment="Label for layout dropdown in subtype dialog">Symboler, primært layout</string>
-    <string name="settings__localization__subtype_symbols2_layout" comment="Label for layout dropdown in subtype dialog">Symboler, sekundært layout</string>
-    <string name="settings__localization__subtype_composer" comment="Label for composer dropdown in subtype dialog.">Opretter</string>
-    <string name="settings__localization__subtype_currency_set" comment="Label for currency set dropdown in subtype dialog. 'set' is used as a noun here and can be compared to a group of elements (in this case currency symbols).">Valutasæt</string>
-    <string name="settings__localization__subtype_numeric_layout" comment="Label for layout dropdown in subtype dialog">Numerisk layout</string>
-    <string name="settings__localization__subtype_numeric_advanced_layout" comment="Label for layout dropdown in subtype dialog">Numerisk (avanceret) layout</string>
-    <string name="settings__localization__subtype_numeric_row_layout" comment="Label for layout dropdown in subtype dialog">Talrækkelayout</string>
-    <string name="settings__localization__subtype_phone_layout" comment="Label for layout dropdown in subtype dialog">Telefon, primært layout</string>
-    <string name="settings__localization__subtype_phone2_layout" comment="Label for layout dropdown in subtype dialog">Telefon, sekundært layout</string>
-    <string name="settings__localization__subtype_select_locale" comment="Subtype select language title">Vælg sprog</string>
-    <string name="settings__localization__subtype_search_locale_placeholder" comment="Subtype search language placeholder">Søg efter et sprog</string>
-    <string name="settings__localization__subtype_search_locale_not_found" comment="Subtype search language not found">Sprog matchende \"{search_term}\" er ikke fundet.</string>
-    <string name="settings__localization__subtype_select_placeholder" comment="Subtype dialog select value placeholder (&amp;#8210; is a hyphen character)">&#8210; vælg &#8210;</string>
-    <string name="settings__localization__subtype_summary" comment="Subtype summary">{characters_name}/{symbols_name}/{currency_set_name}</string>
-    <string name="settings__localization__suggested_subtype_presets" comment="Suggested presets title">Forslået undertypeforvalg</string>
-    <string name="settings__localization__suggested_subtype_presets_none_found" comment="Suggested presets none found">Ingen foreslåede forvalg tilgængelige. Benyt knappen nedenfor for at se alle undertypeforvalg.</string>
-    <string name="settings__localization__subtype_presets" comment="Subtype presets dialog title">Undertypeforvalg</string>
-    <string name="settings__localization__subtype_presets_view_all" comment="View all presets button">Vis alle</string>
-    <string name="settings__localization__subtype_no_subtypes_configured_warning" comment="Warning message that no subtype has been defined">Det ser ud til, at ingen undertyper er opsat. I dette tilfælde faldes der tilbage på undertypen Engelsk/QWERTY!</string>
-    <string name="settings__localization__subtype_error_already_exists" comment="Error message shown in subtype dialog when a subtype to add already exists">Denne undertype findes allerede!</string>
-    <string name="settings__localization__subtype_error_fields_no_value" comment="Error message shown in subtype editor if at least one field is set to '- select -' (means no value specified)">Mindst ét obligatorisk felt har ingen værdi angivet. Vælg værdi(er) for felt(et/erne).</string>
-    <string name="settings__localization__subtype_error_layout_not_installed" comment="Error message shown in subtype list when a layout is not installed, where %s will be replaced by the layout ID">{layout_id} (ikke installeret)</string>
-    <string name="settings__localization__group_layouts__label" comment="Label of layouts group">Layouts</string>
-    <string name="settings__localization__subtype_delete_confirmation_title" comment="Title of the subtype delete confirmation dialog">Bekræft sletning</string>
-    <string name="settings__localization__subtype_delete_confirmation_warning" comment="Warning message in the confirmation dialog to confirm the user's intent to delete">Sikker på, at denne undertype skal slettes?</string>
-    <string name="settings__theme__title" comment="Title of the Theme screen">Tema</string>
-    <string name="pref__theme__mode__label" comment="Label of the theme mode preference">Tematilstand</string>
-    <string name="pref__theme__sunrise_time__label" comment="Label of the sunrise time preference">Solopgangstidspunkt</string>
-    <string name="pref__theme__sunset_time__label" comment="Label of the sunset time preference">Solnedgangstidspunkt</string>
-    <string name="pref__theme__day" comment="Label of the day group (day means light theme)">Dagstema</string>
-    <string name="pref__theme__night" comment="Label of the night group (night means dark theme)">Nattema</string>
-    <string name="pref__theme__theme_accent_color__label" comment="Label of accent color preference in Theme">        Fremhævelsesfarve (Material You-temaer)
-    </string>
-    <string name="settings__theme_manager__title_manage" comment="Title of the theme manager screen for managing installed and custom themes">Håndtér installerede temaer</string>
-    <string name="pref__theme__source_assets" comment="Label for the theme source field">FlorisBoard-app aktiver</string>
-    <string name="pref__theme__source_internal" comment="Label for the theme source field">Intern lagerplads</string>
-    <string name="pref__theme__source_external" comment="Label for the theme source field">Fjernleverandør</string>
-    <string name="settings__theme_manager__title_day" comment="Title of the theme manager screen for day theme selection">Vælg dagstema</string>
-    <string name="settings__theme_manager__title_night" comment="Title of the theme manager screen for night theme selection">Vælg nattema</string>
-    <string name="settings__theme_editor__fine_tune__title">Finjustér editor</string>
-    <string name="settings__theme_editor__fine_tune__level">Redigér niveau</string>
-    <string name="settings__theme_editor__fine_tune__color_representation">Farverepræsentation</string>
-    <string name="settings__theme_editor__fine_tune__display_kbd_after_dialogs">Vis tastatur efter dialoger</string>
-    <string name="settings__theme_editor__add_rule">Tilføj regel</string>
-    <string name="settings__theme_editor__edit_rule">Redigér regel</string>
-    <string name="settings__theme_editor__no_rules_defined">Dette stilart har ingen regler defineret. Tilføj en regel for at begynde tilpasning af dette stilart.</string>
-    <string name="settings__theme_editor__rule_already_exists">Denne stilartregel er allerede defineret.</string>
-    <string name="settings__theme_editor__rule_name">Emne/Annotation</string>
-    <string name="settings__theme_editor__rule_codes">Måltastkoder</string>
-    <string name="settings__theme_editor__rule_groups">Grupper</string>
-    <string name="settings__theme_editor__rule_modes">Måltilstande (lag)</string>
-    <string name="settings__theme_editor__rule_shift_states">Målskifttilstande</string>
-    <string name="settings__theme_editor__rule_selectors">Selektorer</string>
-    <string name="settings__theme_editor__add_code">Tilføj tastekode</string>
-    <string name="settings__theme_editor__edit_code">Redigér tastekode</string>
-    <string name="settings__theme_editor__no_codes_defined">Anvend regel på alle målemner.</string>
-    <string name="settings__theme_editor__no_enum_value_to_add_anymore">Alle værdimuligheder er tilføjet.</string>
-    <string name="settings__theme_editor__code_already_exists">Denne tastekode er allerede defineret.</string>
-    <string name="settings__theme_editor__code_invalid">Denne tastekode er ugyldig. Sørg for, at tastekoden er inden for intervallet {c_min} til {c_max} for tegn, eller {i_min} til {i_max} for interne specialtaster.</string>
-    <string name="settings__theme_editor__code_help_text">Alternativt vil flg. links være en hjælp til at finde den korresponderende tastekode:</string>
-    <string name="settings__theme_editor__code_placeholder">Kode</string>
-    <string name="settings__theme_editor__code_recording_help_text">For at finde koden på en tast, benyt knappen ved siden af kodeinputfeltet. Når aktiveret, registreres det næste tastetryk, og koden indsættes i inputfeltet.</string>
-    <string name="settings__theme_editor__code_recording_started">Tastekoderegistrering startet</string>
-    <string name="settings__theme_editor__code_recording_stopped">Tastekoderegistrering stoppet</string>
-    <string name="settings__theme_editor__code_recording_requires_default_ime_floris">{app_name} skal være standardtastaturet for at kunne registrere en tastekode</string>
-    <string name="settings__theme_editor__code_recording_placeholder">Registrerer…</string>
-    <string name="settings__theme_editor__add_property">Tilføj egenskab</string>
-    <string name="settings__theme_editor__edit_property">Redigér egenskab</string>
-    <string name="settings__theme_editor__property_already_exists">En egenskab med dette navn findes allerede i den aktuelle regel.</string>
-    <string name="settings__theme_editor__property_name">Egenskabsnavn</string>
-    <string name="settings__theme_editor__property_value">Egenskabsværdi</string>
-    <string name="settings__theme_editor__property_value_shape_apply_for_all_corners">Anvend på alle hjørner</string>
-    <string name="settings__theme_editor__property_value_color_dialog_title">Redigér farvestreng</string>
-    <string name="settings__theme_editor__file_selector_dialog_title">Vælg fil</string>
-    <string name="settings__theme_editor__file_selector_no_files_text">Ingen filer er føjet til denne udvidelse endnu. Benyt handlingen \"{action_title}\" i den foregående skærm for at importere filer.</string>
-    <string name="settings__theme_editor__component_meta_is_night_theme">Er nattema</string>
-    <string name="settings__theme_editor__component_meta_is_borderless">Er kantløs</string>
-    <string name="settings__theme_editor__component_meta_stylesheet_path">Stilarksti</string>
-    <string name="settings__theme_editor__component_meta_material_you__title">Material You</string>
-    <string name="settings__theme_editor__stylesheet_error_title">Stilarkfejl</string>
-    <string name="settings__theme_editor__stylesheet_error_description">{app_name} kan tolerant forsøge at indlæse stilarket og tilføje manglende diagrammer, regler, eller fjerne ugyldige regler, egenskaber eller værdier. Skal {app_name} anvende disse ændringer?</string>
-    <string name="settings__theme_editor__component_meta_material_you__palette_style">Palettestl</string>
-    <string name="settings__theme_editor__component_meta_material_you__color_contrast">Farvekontrast</string>
-    <string name="settings__theme_editor__component_meta_material_you__spec_version">Specialversion</string>
-    <string name="snygg__rule_annotation__defines">Variabler</string>
-    <string name="snygg__rule_annotation__defines_description">Derinér variabler i denne regel for at bruge alm. farver og størrelser i stilarket.</string>
-    <string name="snygg__rule_annotation__font">Skrifttype</string>
-    <string name="snygg__rule_annotation__font_name">Skrifttypenavn</string>
-    <string name="snygg__rule_element__root">Root</string>
-    <string name="snygg__rule_element__window">Vindue</string>
-    <string name="snygg__rule_element__key">Tast</string>
-    <string name="snygg__rule_element__key_hint">Tastetip</string>
-    <string name="snygg__rule_element__key_popup_box">Taste pop op-boks</string>
-    <string name="snygg__rule_element__key_popup_element">Taste pop op-emne</string>
-    <string name="snygg__rule_element__key_popup_extended_indicator">Taste pop op udvidet indikator</string>
-    <string name="snygg__rule_element__clipboard_header">Udklipsholderoverskrift</string>
-    <string name="snygg__rule_element__clipboard_header_button">Udklipsholderknap</string>
-    <string name="snygg__rule_element__clipboard_header_text">Udklipsholderoverskriftstekst</string>
-    <string name="snygg__rule_element__clipboard_subheader">Udklipsholderunderoverskrift</string>
-    <string name="snygg__rule_element__clipboard_content">Udklipsholderindhold</string>
-    <string name="snygg__rule_element__clipboard_filter_row">Udklipsholderfilterrække</string>
-    <string name="snygg__rule_element__clipboard_grid">Udklipsholdergitter</string>
-    <string name="snygg__rule_element__clipboard_item">Udklipsholderemne</string>
-    <string name="snygg__rule_element__clipboard_item_description">Udklipsholderemnebeskrivelse</string>
-    <string name="snygg__rule_element__clipboard_item_popup">Udklipsholderemne-pop op</string>
-    <string name="snygg__rule_element__clipboard_item_timestamp">Udklipsholderemne-tidsstempel</string>
-    <string name="snygg__rule_element__clipboard_item_actions">Udklipsholderemne-handlinger</string>
-    <string name="snygg__rule_element__clipboard_item_action">Udklipsholderemne-handling</string>
-    <string name="snygg__rule_element__clipboard_item_action_icon">Udklipsholderemne-handlingsikon</string>
-    <string name="snygg__rule_element__clipboard_item_action_text">Udklipsholderemne-handlingstekst</string>
-    <string name="snygg__rule_element__clipboard_clear_all_dialog">Ryd udklipsholderdialog</string>
-    <string name="snygg__rule_element__clipboard_clear_all_dialog_message">Ryd alle udklipsholderdialogbeskeder</string>
-    <string name="snygg__rule_element__clipboard_clear_all_dialog_buttons">Ryd alle udklipsholderdialogknapper</string>
-    <string name="snygg__rule_element__clipboard_clear_all_dialog_button">Ryd alle udklipsholderdialogknapper</string>
-    <string name="snygg__rule_element__clipboard_history_disabled_title">Deaktivér udklipsholderhistoriktitel</string>
-    <string name="snygg__rule_element__clipboard_history_disabled_message">Udklipsholder slettede beskeder-historik</string>
-    <string name="snygg__rule_element__clipboard_history_disabled_button">Udklipsholder deaktivet knap-historik</string>
-    <string name="snygg__rule_element__clipboard_history_locked_title">Udklipsholder låst titel-historik</string>
-    <string name="snygg__rule_element__clipboard_history_locked_message">Udklipsholder låst besked-historik</string>
-    <string name="snygg__rule_element__extracted_landscape_input_layout">Liggende inputlayout</string>
-    <string name="snygg__rule_element__extracted_landscape_input_field">Liggende inputfelt</string>
-    <string name="snygg__rule_element__extracted_landscape_input_action">Liggende inputhandling</string>
-    <string name="snygg__rule_element__glide_trail">Bevægelsessti</string>
-    <string name="snygg__rule_element__incognito_mode_indicator">Incognitotilstandsindikator</string>
-    <string name="snygg__rule_element__media">Medier</string>
-    <string name="snygg__rule_element__media_emoji_subheader">Mediehumørikon undertitel</string>
-    <string name="snygg__rule_element__media_emoji_key">Mediehumørikontast</string>
-    <string name="snygg__rule_element__media_emoji_key_popup_box">Mediehumørikon pop op-boks</string>
-    <string name="snygg__rule_element__media_emoji_key_popup_element">Mediehumørikontast-emne</string>
-    <string name="snygg__rule_element__media_emoji_key_popup_extended_indicator">Udvidet indikator mediehumørikontast-pop op</string>
-    <string name="snygg__rule_element__media_emoji_tab">Mediehumørikon-fane</string>
-    <string name="snygg__rule_element__media_bottom_row">Medie-bundrække</string>
-    <string name="snygg__rule_element__media_bottom_row_button">Medie-bundrækkeknap</string>
-    <string name="snygg__rule_element__one_handed_panel">Énhåndspanel</string>
-    <string name="snygg__rule_element__one_handed_panel_button">Énhåndspanel-knap</string>
-    <string name="snygg__rule_element__smartbar">Smart-bjælke</string>
-    <string name="snygg__rule_element__smartbar_shared_actions_row">Smart-bjælke delt handlingsrække</string>
-    <string name="snygg__rule_element__smartbar_shared_actions_toggle">Smart-bjælke delt handlingsomskifter</string>
-    <string name="snygg__rule_element__smartbar_extended_actions_row">Smart-bjælke udvidet handlingsrække</string>
-    <string name="snygg__rule_element__smartbar_extended_actions_toggle">Smart-bjælke udvidet handlingsomskifter</string>
-    <string name="snygg__rule_element__smartbar_action_key">Smart-bjælke handlingstast</string>
-    <string name="snygg__rule_element__smartbar_action_tile">Smart-bjælke handlingstitel</string>
-    <string name="snygg__rule_element__smartbar_action_tile_icon">Smart-bjælke handlingstitelikon</string>
-    <string name="snygg__rule_element__smartbar_action_tile_text">Smart-bjælke handlingstiteltekst</string>
-    <string name="snygg__rule_element__smartbar_actions_overflow">Smart-bjælke handlingsoverløb</string>
-    <string name="snygg__rule_element__smartbar_actions_overflow_customize_button">Smart-bjælke handlingsoverløb knaptilpasning</string>
-    <string name="snygg__rule_element__smartbar_actions_editor">Smart-bjælke handlingseditor</string>
-    <string name="snygg__rule_element__smartbar_actions_editor_header">Smart-bjælke handlingseditortitel</string>
-    <string name="snygg__rule_element__smartbar_actions_editor_header_button">Smart-bjælke handlingseditortitel-knap</string>
-    <string name="snygg__rule_element__smartbar_actions_editor_subheader">Smart-bjælke handlingseditorundertitel</string>
-    <string name="snygg__rule_element__smartbar_actions_editor_tile_grid">Smart-bjælke handlingseditorflisegitter</string>
-    <string name="snygg__rule_element__smartbar_actions_editor_tile">Smart-bjælke handlingseditorflise</string>
-    <string name="snygg__rule_element__smartbar_candidates_row">Smart-bjælke kandidatrække</string>
-    <string name="snygg__rule_element__smartbar_candidate_word">Smart-bjælke kandidatord</string>
-    <string name="snygg__rule_element__smartbar_candidate_word_text">Smart-bjælke kandidatordtekst</string>
-    <string name="snygg__rule_element__smartbar_candidate_word_secondary_text">Smart-bjælke kandidatord sekundær tekst</string>
-    <string name="snygg__rule_element__smartbar_candidate_clip">Smart-bjælke kandidatklip</string>
-    <string name="snygg__rule_element__smartbar_candidate_clip_icon">Smart-bjælke kandidatklip-ikon</string>
-    <string name="snygg__rule_element__smartbar_candidate_clip_text">Smart-bjælke kandidatklip-tekst</string>
-    <string name="snygg__rule_element__smartbar_candidate_spacer">Smart-bjælke kandidatafstandsstykke</string>
-    <string name="snygg__rule_element__subtype_panel">Undertypepanel</string>
-    <string name="snygg__rule_element__subtype_panel_header">Undertypepanel-titel</string>
-    <string name="snygg__rule_element__subtype_panel_list">Undertypepanel-liste</string>
-    <string name="snygg__rule_element__subtype_panel_list_item">Undertypepanel-listeemne</string>
-    <string name="snygg__rule_element__subtype_panel_list_item_icon_leading">Undertypepanel-listeemneikon (første)</string>
-    <string name="snygg__rule_element__subtype_panel_list_item_text">Undertypepanel-listeemnetekst</string>
-    <string name="snygg__rule_selector__pressed">Trykket</string>
-    <string name="snygg__rule_selector__focus">I fokus</string>
-    <string name="snygg__rule_selector__hover">Svæve</string>
-    <string name="snygg__rule_selector__disabled">Deaktiveret</string>
-    <string name="snygg__property_name__background">Baggrund</string>
-    <string name="snygg__property_name__foreground">Forgrund</string>
-    <string name="snygg__property_name__background_image">Baggrundsbillede</string>
-    <string name="snygg__property_name__content_scale">Indholdsskala</string>
-    <string name="snygg__property_name__border_color">Kantfarve</string>
-    <string name="snygg__property_name__border_style">Kantstil</string>
-    <string name="snygg__property_name__border_width">Kantbredde</string>
-    <string name="snygg__property_name__font_family">Skrifttypefamilie</string>
-    <string name="snygg__property_name__font_size">Skriftstørrelse</string>
-    <string name="snygg__property_name__font_style">Skriftstil</string>
-    <string name="snygg__property_name__font_weight">Skrifttykkelse</string>
-    <string name="snygg__property_name__letter_spacing">Bogstavsmellemrum</string>
-    <string name="snygg__property_name__line_height">Linjehøjde</string>
-    <string name="snygg__property_name__margin">Margin</string>
-    <string name="snygg__property_name__padding">Polstring</string>
-    <string name="snygg__property_name__shadow_color">Skyggefarve</string>
-    <string name="snygg__property_name__shadow_elevation">Skyggehøjde</string>
-    <string name="snygg__property_name__shape">Form</string>
-    <string name="snygg__property_name__clip">Klip</string>
-    <string name="snygg__property_name__src">Kilde</string>
-    <string name="snygg__property_name__text_align">Tekstjustering</string>
-    <string name="snygg__property_name__text_decoration_line">Textdekorationslinje</string>
-    <string name="snygg__property_name__text_max_lines">Maks. tekstlinjer</string>
-    <string name="snygg__property_name__text_overflow">Tekstoverløb</string>
-    <string name="snygg__property_name__var_primary">Primær farve</string>
-    <string name="snygg__property_name__var_primary_variant">Primær farve (variant)</string>
-    <string name="snygg__property_name__var_secondary">Sekundær farve</string>
-    <string name="snygg__property_name__var_secondary_variant">Sekundær farve (variant)</string>
-    <string name="snygg__property_name__var_background">Fælles baggrund</string>
-    <string name="snygg__property_name__var_surface">Fælles overflade</string>
-    <string name="snygg__property_value__explicit_inherit">Overtag</string>
-    <string name="snygg__property_value__solid_color">Ensfarvet</string>
-    <string name="snygg__property_value__material_you_light_color">Material You color (Light)</string>
-    <string name="snygg__property_value__material_you_dark_color">Material You color (Dark)</string>
-    <string name="snygg__property_value__rectangle_shape">Rektangelform</string>
-    <string name="snygg__property_value__circle_shape">Cirkelform</string>
-    <string name="pref__input_feedback__audio_enabled__label" comment="Preference title">Aktivér lydfeedback</string>
-    <string name="pref__input_feedback__haptic_enabled__label" comment="Preference title">Aktiver haptisk feedback</string>
-    <string name="pref__input_feedback__haptic_vibration_mode__label" comment="Preference title">Vibrationstilstand</string>
-    <string name="pref__input_feedback__haptic_vibration_duration__label" comment="Preference title">Vibrationsvarighed</string>
-    <string name="pref__input_feedback__haptic_vibration_strength__label" comment="Preference title">Vibrationsstyrke</string>
-    <string name="pref__input_feedback__haptic_feat_key_press__label" comment="Preference title">Tasttryksvibration</string>
-    <string name="pref__input_feedback__haptic_feat_key_long_press__label" comment="Preference title">Langt tasttryksvibration</string>
-    <string name="pref__input_feedback__any_feat_gesture_swipe__summary" comment="Preference summary">ikke implementeret</string>
-    <string name="settings__keyboard__title" comment="Title of Keyboard preferences screen">Tastatur</string>
-    <string name="pref__keyboard__number_row__label" comment="Preference title">Nummerække</string>
-    <string name="pref__keyboard__group_layout__label" comment="Preference group title">Opsætning</string>
-    <string name="pref__keyboard__group_keypress__label" comment="Preference group title">Tastetryk</string>
-    <string name="pref__keyboard__popup_enabled__label" comment="Preference title">Popup synlighed</string>
-    <string name="pref__keyboard__popup_enabled__summary" comment="Preference summary">Hvis popup ved tastetryk</string>
-    <string name="pref__keyboard__long_press_delay__label" comment="Preference title">Langt tastetryk forsinkelse</string>
-    <!-- Smartbar strings -->
-    <string name="settings__smartbar__title" comment="Title of Smartbar screen">SmartBjælke</string>
-    <string name="pref__smartbar__enabled__label" comment="Preference title">Aktivér Smartbar</string>
-    <string name="pref__smartbar__enabled__summary" comment="Preference summary">Vil blive vist over tastaturet</string>
-    <string name="pref__smartbar__layout__label" comment="Preference title">Opsætning</string>
-    <!-- Typing strings -->
-    <string name="settings__typing__title" comment="Title of Typing screen">Indtastning</string>
-    <string name="pref__suggestion__title" comment="Preference group title">Forslag</string>
-    <string name="pref__suggestion__enabled__label" comment="Preference title">Vis anbefalinger</string>
-    <string name="pref__suggestion__enabled__summary" comment="Preference summary">Vis forslag imens du skriver</string>
-    <string name="pref__correction__title" comment="Preference group title">Rettelser</string>
-    <string name="pref__correction__auto_capitalization__label" comment="Preference title">Automatisk stort bogstav</string>
-    <string name="pref__correction__auto_capitalization__summary" comment="Preference summary">Gør bogstaver i ord store baseret på nuværende inputskontekst</string>
-    <string name="pref__correction__remember_caps_lock_state__label" comment="Preference title">Husk caps lock-tilstand</string>
-    <string name="pref__correction__remember_caps_lock_state__summary" comment="Preference summary">Caps lock vil forblive aktiveret ved skift af tekstfelter</string>
-    <string name="pref__correction__double_space_period__label" comment="Preference title">Dobbelt-mellemrumspunktum</string>
-    <string name="pref__correction__double_space_period__summary" comment="Preference summary">Tast to gange på mellemrum for at indætte et punktum efterfulgt af mellemrum</string>
-    <string name="pref__spelling__title" comment="Preference group title">Stavning</string>
-    <string name="pref__spelling__language_mode__label" comment="Label of Language mode pref">Sprog</string>
-    <string name="settings__dictionary__title" comment="Title of the User dictionaries screen">Brugerordbøger</string>
-    <string name="pref__dictionary__enable_system_user_dictionary__label" comment="Preference title">Aktiver systembrugerordbøger</string>
-    <string name="settings__udm__all_languages" comment="Label of the For all languages entry in the language list">For alle sprog</string>
-    <string name="settings__udm__dialog__title_add" comment="Label for the title (when in adding mode) in the user dictionary add/edit dialog">Tilføj ord</string>
-    <string name="settings__udm__dialog__title_edit" comment="Label for the title (when in editing mode) in the user dictionary add/edit dialog">Rediger ord</string>
-    <string name="settings__udm__dialog__word_label" comment="Label for the word in the user dictionary add/edit dialog">Ord</string>
-    <string name="settings__udm__dialog__word_error_empty" comment="Error label for the word in the user dictionary add/edit dialog">Indtast venligst et ord</string>
-    <string name="settings__udm__dialog__shortcut_label" comment="Label for the shortcut in the user dictionary add/edit dialog">Genvej (valgfri)</string>
-    <string name="settings__gestures__title" comment="Title of Gestures screen">Bevægelser &amp; Strygeskrivning</string>
-    <string name="pref__glide__title" comment="Preference group title">Strygeskrivning</string>
-    <string name="pref__glide__enabled__summary" comment="Preference summary">Skriv ord ved at stryge fingeren igennem bogstaver</string>
-    <string name="pref__glide__show_trail__summary" comment="Preference summary">Vil forsvinde efter hvert ord</string>
-    <string name="pref__gestures__swipe_up__label" comment="Preference title">Stryg opad</string>
-    <string name="pref__gestures__swipe_down__label" comment="Preference title">Stryg nedad</string>
-    <string name="pref__gestures__swipe_left__label" comment="Preference title">Stryg til venstre</string>
-    <string name="pref__gestures__swipe_right__label" comment="Preference title">Swipe til højre</string>
-    <string name="pref__gestures__space_bar_swipe_up__label" comment="Preference title">Space bar knalde op</string>
-    <string name="pref__gestures__space_bar_swipe_left__label" comment="Preference title">Stryg til venstre på mellemrumstasten</string>
-    <string name="pref__gestures__space_bar_swipe_right__label" comment="Preference title">Stryg til højre på mellemrumstasten</string>
-    <string name="pref__gestures__space_bar_long_press__label" comment="Preference title">Langt tryk på mellemrumstasten</string>
-    <string name="pref__gestures__delete_key_swipe_left__label" comment="Preference title">Stryg til venstre på slettetasten</string>
-    <string name="pref__gestures__delete_key_long_press__label" comment="Preference title">Langt tryk på slettetasten</string>
-    <string name="settings__other__title" comment="Title of Other settings">Andet</string>
-    <string name="pref__other__settings_theme__label" comment="Label of Settings theme preference in Other">Temaindstillinger</string>
-    <string name="pref__other__settings_theme__auto_amoled" comment="Possible value of Settings theme preference in Other">System standard (AMOLED)</string>
-    <string name="pref__other__settings_theme__light" comment="Possible value of Settings theme preference in Other">Lys</string>
-    <string name="pref__other__settings_theme__dark" comment="Possible value of Settings theme preference in Other">Mørk</string>
-    <string name="pref__other__settings_theme__amoled_dark" comment="Possible value of Settings theme preference in Other">AMOLED mørk</string>
-    <string name="pref__other__settings_language__label" comment="Label of Settings language preference in Other">Sprogindstillinger</string>
-    <!-- About UI strings -->
-    <string name="about__title" comment="Title of About activity">Omkring</string>
-    <string name="about__view_licenses" comment="Label of View licenses button in About">Open source licenser</string>
-    <string name="about__view_privacy_policy" comment="Label of View privacy policy button in About">Privatlivspolitik</string>
-    <string name="about__view_source_code" comment="Label of View source code button in About">Source kode</string>
-    <string name="about__license__title" comment="Title of Open-source licenses dialog">Open source licenser</string>
-    <string name="about__version__title" comment="Preference title">Version</string>
-    <string name="about__version_copied__title" comment="Title of the toast for copying the version string">Version kopieret til udklipsholderen</string>
-    <string name="about__version_copied__error" comment="Title of the error toast for copying the version string">Noget gik galt: {error_message}</string>
-    <string name="about__changelog__title" comment="Preference title">Ændringslog</string>
-    <string name="about__changelog__summary" comment="Preference summary">Nyheder</string>
-    <string name="about__repository__title" comment="Preference title">Projektarkiv (GitHub)</string>
-    <string name="about__repository__summary" comment="Preference summary">Kildekode, diskussioner, problemer og information</string>
-    <string name="about__privacy_policy__title" comment="Preference title">Privatlivspolitik</string>
-    <string name="about__privacy_policy__summary" comment="Preference summary">Privatlivspolitikken for dette projekt</string>
-    <string name="about__project_license__title" comment="Preference title">Projektlicens</string>
-    <!-- Setup UI strings -->
-    <string name="setup__title" comment="Title of Setup">Velkommen!</string>
-    <string name="setup__footer__privacy_policy" comment="Privacy policy label for URL">Privatlivspolitik</string>
-    <string name="setup__footer__repository" comment="Repository label for URL">Projektarkiv</string>
-    <string name="setup__enable_ime__title">Aktivér {app_name}</string>
-    <string name="setup__select_ime__title">Vælg {app_name}</string>
-    <string name="setup__select_ime__switch_keyboard_btn">Skift tastatur</string>
-    <!-- Physical keyboard -->
-    <!-- Back up & Restore -->
-    <!-- Crash Dialog strings -->
-    <string name="crash_dialog__title" comment="Title of crash dialog">FlorisBoard fejlrapport</string>
-    <string name="crash_dialog__close" comment="Label of Close button in crash dialog">Luk</string>
-    <!-- Clipboard strings -->
-    <string name="clipboard__header_title">Udklipsholder</string>
-    <string name="clipboard__group_other">Andet</string>
-    <string name="clip__clear_history">Ryd historik</string>
-    <string name="clip__delete_item">Slet</string>
-    <string name="clip__paste_item">Indsæt</string>
-    <string name="settings__clipboard__title">Udklipsholder</string>
-    <string name="pref__clipboard__group_clipboard_history__label">Udklipsholderhistorik</string>
-    <!-- Devtools strings -->
-    <!-- Extension strings -->
-    <string name="ext__meta__description">Beskriveslse</string>
-    <string name="ext__meta__homepage">Hjemmeside</string>
-    <string name="ext__meta__keywords">Nøgleord</string>
-    <string name="ext__meta__license">Licens</string>
-    <string name="ext__meta__title">Titel</string>
-    <string name="ext__meta__version">Version</string>
-    <string name="ext__error__not_found_title">Udvidelse ikke fundet</string>
-    <!-- Action strings -->
-    <!-- Error strings (generic) -->
-    <!-- General strings -->
-    <!-- Screen orientation strings -->
-    <!-- State strings -->
-    <string name="state__disabled">Deaktivéret</string>
-    <string name="state__enabled">Aktivéret</string>
-    <!-- Enum label and description strings -->
-    <string name="enum__landscape_input_ui_mode__never_show" comment="Enum value label">Vis aldrig</string>
-    <string name="enum__landscape_input_ui_mode__always_show" comment="Enum value label">Vis altid</string>
-    <string name="enum__landscape_input_ui_mode__dynamically_show" comment="Enum value label">Vis dynamisk</string>
-    <string name="enum__swipe_action__no_action" comment="Enum value label">Ingen handling</string>
-    <string name="enum__swipe_action__delete_characters_precisely" comment="Enum value label">Slet tegn præcist</string>
-    <string name="enum__swipe_action__delete_words_precisely" comment="Enum value label">Slet ord præcist</string>
-    <string name="enum__swipe_action__hide_keyboard" comment="Enum value label">Skjul tastatur</string>
-    <string name="enum__swipe_action__insert_space" comment="Enum value label">Indsæt mellemrum</string>
-    <string name="enum__swipe_action__move_cursor_up" comment="Enum value label">Flyt musen op</string>
-    <string name="enum__swipe_action__move_cursor_down" comment="Enum value label">Flyt musen ned</string>
-    <string name="enum__swipe_action__move_cursor_left" comment="Enum value label">Flyt musen venstre</string>
-    <string name="enum__swipe_action__move_cursor_right" comment="Enum value label">Flyt musen højre</string>
-    <string name="enum__swipe_action__undo" comment="Enum value label">Fortryd</string>
-    <string name="enum__swipe_action__switch_to_prev_keyboard" comment="Enum value label">Skift til forrige tastatur</string>
-    <string name="enum__theme_mode__always_day" comment="Enum value label">Altid dag</string>
-    <string name="enum__theme_mode__always_night" comment="Enum value label">Altid nat</string>
-    <string name="enum__utility_key_action__switch_to_emojis" comment="Enum value label">Skift til emojis</string>
-    <string name="enum__utility_key_action__switch_language" comment="Enum value label">Skift sprog</string>
-    <string name="enum__utility_key_action__switch_keyboard_app" comment="Enum value label">Skift tastatur app</string>
-    <string name="enum__utility_key_action__dynamic_switch_language_emojis" comment="Enum value label">Dynamisk: Skift til emojis / Skift sprog</string>
-    <!-- Unit strings (symbols) -->
-    <!-- Unit strings (written words) -->
-    <plurals name="unit__hours__written">
-        <item quantity="one">{v} time</item>
-        <item quantity="other">{v} timer</item>
-    </plurals>
-    <plurals name="unit__minutes__written">
-        <item quantity="one">{v} minut</item>
-        <item quantity="other">{v} minutter</item>
-    </plurals>
-    <plurals name="unit__seconds__written">
-        <item quantity="one">{v} sekund</item>
-        <item quantity="other">{v} sekunder</item>
-    </plurals>
-    <plurals name="unit__items__written">
-        <item quantity="one">{v} emne</item>
-        <item quantity="other">{v} emner</item>
-    </plurals>
+<!-- 
+/*
+**
+** Copyright 2008, The Android Open Source Project
+**
+** Licensed under the Apache License, Version 2.0 (the "License");
+** you may not use this file except in compliance with the License.
+** You may obtain a copy of the License at
+**
+**     http://www.apache.org/licenses/LICENSE-2.0
+**
+** Unless required by applicable law or agreed to in writing, software
+** distributed under the License is distributed on an "AS IS" BASIS,
+** WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+** See the License for the specific language governing permissions and
+** limitations under the License.
+*/
+ --><resources xmlns:android="http://schemas.android.com/apk/res/android" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="english_ime_input_options" msgid="3909945612939668554">"Indstillinger for input"</string>
+    <string name="use_contacts_for_spellchecking_option_title" msgid="5374120998125353898">"Anvend kontaktnavne"</string>
+    <string name="use_contacts_for_spellchecking_option_summary" msgid="8754413382543307713">"Stavekontrollen bruger ord fra dine kontaktpersondata"</string>
+    <string name="vibrate_on_keypress" msgid="5258079494276955460">"Vibration ved tastetryk"</string>
+    <string name="sound_on_keypress" msgid="6093592297198243644">"Lyd ved tastetryk"</string>
+    <string name="popup_on_keypress" msgid="123894815723512944">"Pop op ved tastetryk"</string>
+    <string name="settings_screen_preferences" msgid="2696713156722014624">"Præferencer"</string>
+    <string name="settings_screen_accounts" msgid="2786418968536696670">"Konti og privatliv"</string>
+    <string name="settings_screen_appearance" msgid="7358046399111611615">"Udseende og layouts"</string>
+    <string name="settings_screen_gesture" msgid="8826372746901183556">"Glidende indtastning"</string>
+    <string name="settings_screen_correction" msgid="1616818407747682955">"Tekstkorrigering"</string>
+    <string name="settings_screen_advanced" msgid="7472408607625972994">"Avanceret"</string>
+    <string name="settings_screen_theme" msgid="2137262503543943871">"Tema"</string>
+    <string name="enable_split_keyboard" msgid="4177264923999493614">"Aktivér delt tastatur"</string>
+    <string name="include_other_imes_in_language_switch_list" msgid="4533689960308565519">"Skift inputmetode"</string>
+    <string name="include_other_imes_in_language_switch_list_summary" msgid="840637129103317635">"Tasten til sprogskift gælder også for andre inputmetoder"</string>
+    <string name="show_language_switch_key" msgid="5915478828318774384">"Knap til sprogskift"</string>
+    <string name="show_language_switch_key_summary" msgid="7343403647474265713">"Vis, når der er aktiveret flere inputsprog"</string>
+    <string name="key_preview_popup_dismiss_delay" msgid="6213164897443068248">"Forsinkelse ved afvisning af taste-pop op"</string>
+    <string name="key_preview_popup_dismiss_no_delay" msgid="2096123151571458064">"Ingen forsinkelse"</string>
+    <string name="key_preview_popup_dismiss_default_delay" msgid="2166964333903906734">"Standard"</string>
+    <string name="abbreviation_unit_milliseconds" msgid="8700286094028323363">"<xliff:g id="MILLISECONDS">%s</xliff:g> ms"</string>
+    <string name="settings_system_default" msgid="6268225104743331821">"Systemstandard"</string>
+    <string name="use_contacts_dict" msgid="4435317977804180815">"Foreslå navne på kontakter"</string>
+    <string name="use_contacts_dict_summary" msgid="6599983334507879959">Brug kontaktnavne til forslag og rettelser</string>
+    <string name="use_personalized_dicts" msgid="5167396352105467626">"Tilpassede forslag"</string>
+    <string name="enable_metrics_logging" msgid="5506372337118822837">Forbedr <xliff:g id="APPLICATION_NAME" example="Android Keyboard">%s</xliff:g></string>
+    <string name="use_double_space_period" msgid="8781529969425082860">"To mellemrum for punktum"</string>
+    <string name="use_double_space_period_summary" msgid="6532892187247952799">"To tryk på mellemrumstasten indsætter et punktum og et mellemrum"</string>
+    <string name="auto_cap" msgid="1719746674854628252">"Skriv automatisk med stort"</string>
+    <string name="auto_cap_summary" msgid="7934452761022946874">"Skriv det første ord i hver sætning med stort"</string>
+    <string name="edit_personal_dictionary" msgid="3996910038952940420">"Personlig ordbog"</string>
+    <string name="configure_dictionaries_title" msgid="4238652338556902049">"Ekstra ordbøger"</string>
+    <string name="main_dictionary" msgid="4798763781818361168">"Hovedordbog"</string>
+    <string name="prefs_show_suggestions" msgid="8026799663445531637">"Vis rettelsesforslag"</string>
+    <string name="prefs_show_suggestions_summary" msgid="1583132279498502825">"Vis ordforslag under indtastning"</string>
+    <string name="prefs_block_potentially_offensive_title" msgid="5078480071057408934">"Bloker stødende ord"</string>
+    <string name="prefs_block_potentially_offensive_summary" msgid="2371835479734991364">"Foreslå ikke potentielt stødende ord"</string>
+    <string name="auto_correction" msgid="7630720885194996950">"Automatisk rettelse"</string>
+    <string name="auto_correction_summary" msgid="5625751551134658006">"Mellemrumstast og tegnsætning retter automatisk forkerte ord"</string>
+    <string name="auto_correction_threshold_mode_off" msgid="8470882665417944026">"Fra"</string>
+    <string name="auto_correction_threshold_mode_modest" msgid="8788366690620799097">"Moderat"</string>
+    <string name="auto_correction_threshold_mode_aggressive" msgid="7319007299148899623">"Middel"</string>
+    <string name="auto_correction_threshold_mode_very_aggressive" msgid="1853309024129480416">"Maksimal"</string>
+    <string name="bigram_prediction" msgid="1084449187723948550">"Forslag til næste ord"</string>
+    <string name="bigram_prediction_summary" msgid="3896362682751109677">"Brug det forrige ord til at give forslag"</string>
+    <string name="gesture_input" msgid="826951152254563827">"Aktivér glidende indtastning"</string>
+    <string name="gesture_input_summary" msgid="9180350639305731231">"Skriv et ord ved at trække fingeren rundt mellem bogstaverne"</string>
+    <string name="gesture_preview_trail" msgid="3802333369335722221">"Vis glidende trykspor"</string>
+    <string name="gesture_floating_preview_text" msgid="4443240334739381053">"Dynamiske ordeksempler"</string>
+    <string name="gesture_floating_preview_text_summary" msgid="4472696213996203533">"Se ordforslag ved glidende indtastning"</string>
+    <string name="gesture_space_aware" msgid="2078291600664682496">"Glidende mellemrum"</string>
+    <string name="gesture_space_aware_summary" msgid="4371385818348528538">"Tilføj mellemrum ved at glide til mellemrumstasten"</string>
+    <string name="voice_input" msgid="3583258583521397548">"Knap til indtaling"</string>
+    <string name="voice_input_disabled_summary" msgid="6323489602945135165">"Der er ingen aktiverede indtalingsmetoder. Tjek indstillingerne for sprog og indtastning."</string>
+    <string name="configure_input_method" msgid="373356270290742459">"Konfigurer inputmetoder"</string>
+    <string name="language_selection_title" msgid="3666971864764478269">"Sprog"</string>
+    <string name="help_and_feedback" msgid="5328219371839879161">"Hjælp og feedback"</string>
+    <string name="select_language" msgid="5709487854987078367">"Sprog"</string>
+    <string name="hint_add_to_dictionary" msgid="2645988432867033007">"Tryk igen for at gemme"</string>
+    <string name="hint_add_to_dictionary_without_word" msgid="6710206006427574423">"Tryk her for at gemme"</string>
+    <string name="has_dictionary" msgid="6071847973466625007">"Ordbog er tilgængelig"</string>
+    <string name="keyboard_layout" msgid="8451164783510487501">"Tastaturtema"</string>
+    <string name="switch_accounts" msgid="3321216593719006162">"Skift konto"</string>
+    <string name="no_accounts_selected" msgid="2073821619103904330">"Du har ikke valgt en konto"</string>
+    <string name="account_selected" msgid="2846876462199625974">Bruger i øjeblikket <xliff:g id="EMAIL_ADDRESS" example="someone@example.com">%1$s</xliff:g></string>
+    <string name="account_select_ok" msgid="9141195141763227797">"OK"</string>
+    <string name="account_select_cancel" msgid="5181012062618504340">"Annuller"</string>
+    <string name="account_select_sign_out" msgid="3299651159390187933">"Log ud"</string>
+    <string name="account_select_title" msgid="6279711684772922649">"Vælg den konto, du vil bruge"</string>
+    <string name="subtype_en_GB" msgid="88170601942311355">"engelsk (Storbritannien)"</string>
+    <string name="subtype_en_US" msgid="6160452336634534239">"engelsk (USA)"</string>
+    <string name="subtype_es_US" msgid="5583145191430180200">"Spansk (USA)"</string>
+    <string name="subtype_hi_ZZ" msgid="8860448146262798623">"Hinglish"</string>
+    <string name="subtype_sr_ZZ" msgid="9059219552986034343">"Serbisk (latinsk)"</string>
+    <string name="subtype_with_layout_en_GB" msgid="1931018968641592304">Engelsk (Storbritannien) (<xliff:g id="KEYBOARD_LAYOUT" example="QWERTY">%s</xliff:g>)</string>
+    <string name="subtype_with_layout_en_US" msgid="8809311287529805422">Engelsk (USA) (<xliff:g id="KEYBOARD_LAYOUT" example="QWERTY">%s</xliff:g>)</string>
+    <string name="subtype_with_layout_es_US" msgid="510930471167541338">Spansk (USA) (<xliff:g id="KEYBOARD_LAYOUT" example="QWERTY">%s</xliff:g>)</string>
+    <string name="subtype_with_layout_hi_ZZ" msgid="6827402953860547044">Hinglish (<xliff:g id="KEYBOARD_LAYOUT" example="QWERTY">%s</xliff:g>)</string>
+    <string name="subtype_with_layout_sr_ZZ" msgid="2859024772719772407">Serbisk (<xliff:g id="KEYBOARD_LAYOUT" example="QWERTY">%s</xliff:g>)</string>
+    <string name="subtype_generic_traditional" msgid="8584594350973800586"><xliff:g id="LANGUAGE_NAME" example="Nepali">%s</xliff:g> (traditionelt)</string>
+    <string name="subtype_generic_compact" msgid="3353673321203202922"><xliff:g id="LANGUAGE_NAME" example="Hindi">%s</xliff:g> (kompakt)</string>
+    <string name="subtype_no_language" msgid="7137390094240139495">"Intet sprog (Alfabet)"</string>
+    <string name="subtype_no_language_qwerty" msgid="244337630616742604">"Alfabet (QWERTY)"</string>
+    <string name="subtype_no_language_qwertz" msgid="443066912507547976">"Alfabet (QWERTZ)"</string>
+    <string name="subtype_no_language_azerty" msgid="8144348527575640087">"Alfabet (AZERTY)"</string>
+    <string name="subtype_no_language_dvorak" msgid="1564494667584718094">"Alfabet (Dvorak)"</string>
+    <string name="subtype_no_language_colemak" msgid="5837418400010302623">"Alfabet (Colemak)"</string>
+    <string name="subtype_no_language_pcqwerty" msgid="5354918232046200018">"Alfabet (PC)"</string>
+    <string name="subtype_emoji" msgid="7483586578074549196">"Emoji"</string>
+    <string name="keyboard_theme" msgid="4909551808526178852">"Tastaturtema"</string>
+    <string name="custom_input_styles_title" msgid="8429952441821251512">"Tilpasset inputtypografi"</string>
+    <string name="add_style" msgid="6163126614514489951">"Tilføj typografi"</string>
+    <string name="add" msgid="8299699805688017798">"Tilføj"</string>
+    <string name="remove" msgid="4486081658752944606">"Fjern"</string>
+    <string name="save" msgid="7646738597196767214">"Gem"</string>
+    <string name="subtype_locale" msgid="8576443440738143764">"Sprog"</string>
+    <string name="keyboard_layout_set" msgid="4309233698194565609">"Layout"</string>
+    <string name="custom_input_style_note_message" msgid="8826731320846363423">"Din tilpassede indtastningsmetode skal være aktiveret, før du begynder at bruge den. Vil du gøre det nu?"</string>
+    <string name="enable" msgid="5031294444630523247">"Aktivér"</string>
+    <string name="not_now" msgid="6172462888202790482">"Ikke nu"</string>
+    <string name="custom_input_style_already_exists" msgid="8008728952215449707">Denne inputstil findes allerede: <xliff:g id="INPUT_STYLE_NAME" example="English (Dvorak)">%s</xliff:g></string>
+    <string name="prefs_keypress_vibration_duration_settings" msgid="7918341459947439226">"Vibrationstid ved tastetryk"</string>
+    <string name="prefs_keypress_sound_volume_settings" msgid="6027007337036891623">"Lydstyrke ved tastetryk"</string>
+    <string name="prefs_key_longpress_timeout_settings" msgid="6102240298932897873">"Forsinket langt tastetryk"</string>
+    <string name="prefs_enable_emoji_alt_physical_key" msgid="5963640002335470112">"Emoji på fysisk tastatur"</string>
+    <string name="prefs_enable_emoji_alt_physical_key_summary" msgid="5259484820941627827">"Alt-tasten på det fysiske tastatur viser emojipaletten"</string>
+    <string name="button_default" msgid="3988017840431881491">"Standard"</string>
+    <string name="setup_welcome_title" msgid="6112821709832031715">Velkommen til <xliff:g id="APPLICATION_NAME" example="Android Keyboard">%s</xliff:g></string>
+    <string name="setup_welcome_additional_description" msgid="8150252008545768953">"med glidende indtastning"</string>
+    <string name="setup_start_action" msgid="8936036460897347708">"Kom godt i gang"</string>
+    <string name="setup_next_action" msgid="371821437915144603">"Næste trin"</string>
+    <string name="setup_steps_title" msgid="6400373034871816182"><xliff:g id="APPLICATION_NAME" example="Android Keyboard">%s</xliff:g> konfigureres</string>
+    <string name="setup_step1_title" msgid="3147967630253462315">Aktivér <xliff:g id="APPLICATION_NAME" example="Android Keyboard">%s</xliff:g></string>
+    <string name="setup_step1_instruction" msgid="4295448056733329661">Markér \"<xliff:g id="APPLICATION_NAME" example="Android Keyboard">%s</xliff:g>\" i dine indstillinger for sprog og indtastning. Dermed får appen tilladelse til at køre på din enhed.</string>
+    <string name="setup_step1_finished_instruction" msgid="8701441895377434947"><xliff:g id="APPLICATION_NAME" example="Android Keyboard">%s</xliff:g> er allerede aktiveret i dine indstillinger for sprog og indtastning, så dette trin er gennemført. Fortsæt til næste!</string>
+    <string name="setup_step1_action" msgid="4366513534999901728">"Aktivér i Indstillinger"</string>
+    <string name="setup_step2_title" msgid="6860725447906690594">Skift til <xliff:g id="APPLICATION_NAME" example="Android Keyboard">%s</xliff:g></string>
+    <string name="setup_step2_instruction" msgid="9141481964870023336">Dernæst skal du vælge \"<xliff:g id="APPLICATION_NAME" example="Android Keyboard">%s</xliff:g>\" som din aktive tekst-inputmetode.</string>
+    <string name="setup_step2_action" msgid="1660330307159824337">"Skift indtastningsmetode"</string>
+    <string name="setup_step3_title" msgid="3154757183631490281">Så er du klar!</string>
+    <string name="setup_step3_instruction" msgid="8025981829605426000">Nu kan du skrive i alle dine favoritapps med <xliff:g id="APPLICATION_NAME" example="Android Keyboard">%s</xliff:g>.</string>
+    <string name="setup_step3_action" msgid="600879797256942259">"Konfigurer flere sprog"</string>
+    <string name="setup_finish_action" msgid="276559243409465389">"Afslut"</string>
+    <string name="show_setup_wizard_icon" msgid="5008028590593710830">"Vis appikon"</string>
+    <string name="show_setup_wizard_icon_summary" msgid="4119998322536880213">"Vis appikon i starteren"</string>
+    <string name="app_name" msgid="6320102637491234792">Ordbogsudbyder</string>
+    <string name="dictionary_provider_name" msgid="3027315045397363079">Ordbogsudbyder</string>
+    <string name="dictionary_service_name" msgid="6237472350693511448">"Ordbogstjeneste"</string>
+    <string name="download_description" msgid="6014835283119198591">"Opdateringsoplysninger for ordbøger"</string>
+    <string name="dictionary_settings_title" msgid="8091417676045693313">"Ekstra ordbøger"</string>
+    <string name="dictionary_settings_summary" msgid="5305694987799824349">"Indstillinger for ordbøger"</string>
+    <string name="user_dictionaries" msgid="3582332055892252845">"Brugerordbøger"</string>
+    <string name="default_user_dict_pref_name" msgid="1625055720489280530">"Brugerordbog"</string>
+    <string name="dictionary_available" msgid="4728975345815214218">"Ordbog er tilgængelig"</string>
+    <string name="dictionary_downloading" msgid="2982650524622620983">"Downloader i øjeblikket"</string>
+    <string name="dictionary_installed" msgid="8081558343559342962">"Installeret"</string>
+    <string name="dictionary_disabled" msgid="8950383219564621762">"Installeret, deaktiveret"</string>
+    <string name="cannot_connect_to_dict_service" msgid="9216933695765732398">"Ingen ordbogstjeneste"</string>
+    <string name="no_dictionaries_available" msgid="8039920716566132611">"Ingen tilg. ordbøger"</string>
+    <string name="check_for_updates_now" msgid="8087688440916388581">"Opdater"</string>
+    <string name="last_update" msgid="730467549913588780">"Sidst opdateret"</string>
+    <string name="message_updating" msgid="4457761393932375219">"Søger efter opdateringer"</string>
+    <string name="message_loading" msgid="5638680861387748936">"Indlæser…"</string>
+    <string name="main_dict_description" msgid="3072821352793492143">"Hovedordbog"</string>
+    <string name="cancel" msgid="6830980399865683324">"Annuller"</string>
+    <string name="go_to_settings" msgid="3876892339342569259">"Indstillinger"</string>
+    <string name="install_dict" msgid="180852772562189365">"Installer"</string>
+    <string name="cancel_download_dict" msgid="7843340278507019303">"Annuller"</string>
+    <string name="delete_dict" msgid="756853268088330054">"Slet"</string>
+    <string name="version_text" msgid="2715354215568469385">Version <xliff:g id="VERSION_NUMBER" example="1.0.1864.643521">%1$s</xliff:g></string>
+    <string name="user_dict_settings_add_menu_title" msgid="1254195365689387076">"Tilføj"</string>
+    <string name="user_dict_settings_add_dialog_title" msgid="4096700390211748168">"Føj til ordbog"</string>
+    <string name="user_dict_settings_add_screen_title" msgid="5818914331629278758">"Sætning"</string>
+    <string name="user_dict_settings_add_dialog_more_options" msgid="5671682004887093112">"Flere muligheder"</string>
+    <string name="user_dict_settings_add_dialog_less_options" msgid="2716586567241724126">"Færre muligh."</string>
+    <string name="user_dict_settings_add_dialog_confirm" msgid="4703129507388332950">"OK"</string>
+    <string name="user_dict_settings_add_word_option_name" msgid="6665558053408962865">"Ord:"</string>
+    <string name="user_dict_settings_add_shortcut_option_name" msgid="3094731590655523777">"Genvej:"</string>
+    <string name="user_dict_settings_add_locale_option_name" msgid="4738643440987277705">"Sprog:"</string>
+    <string name="user_dict_settings_add_word_hint" msgid="4902434148985906707">"Skriv et ord"</string>
+    <string name="user_dict_settings_add_shortcut_hint" msgid="2265453012555060178">"Valgfri genvej"</string>
+    <string name="user_dict_settings_edit_dialog_title" msgid="3765774633869590352">"Rediger ord"</string>
+    <string name="user_dict_settings_context_menu_edit_title" msgid="6812255903472456302">"Rediger"</string>
+    <string name="user_dict_settings_context_menu_delete_title" msgid="8142932447689461181">"Slet"</string>
+    <string name="user_dict_settings_empty_text" msgid="6889278304342592383">"Du har ikke nogen ord i brugerordbogen. Du kan tilføje et ord ved at trykke på knappen Tilføj (+)."</string>
+    <string name="user_dict_settings_all_languages" msgid="8276126583216298886">"For alle sprog"</string>
+    <string name="user_dict_settings_more_languages" msgid="7131268499685180461">Flere sprog…</string>
+    <string name="user_dict_settings_delete" msgid="110413335187193859">"Slet"</string>
+    <string name="user_dict_fast_scroll_alphabet" msgid="5431919401558285473">" ABCDEFGHIJKLMNOPQRSTUVWXYZ"</string>
+    <string name="settings_category_clipboard_history">Udklipsholder-historik</string>
+    <string name="settings_category_correction">Rettelser</string>
+    <string name="settings_category_suggestions">Forslag</string>
+    <string name="settings_category_experimental">Eksperimentelt</string>
+    <string name="settings_no_limit">Ingen grænse</string>
+    <string name="enable_clipboard_history">Aktivér udklipsholderhistorik</string>
+    <string name="enable_clipboard_history_summary">Hvis deaktiveret, vil udklipsholdertasten indsætte eventuelt indhold af udklipsholderen</string>
+    <string name="clipboard_history_retention_time">Opbevaringstid for historik</string>
+    <string name="subtype_no_language_colemak_dh">Alfabet (Colemak Mod-DH)</string>
+    <string name="amoled_mode">Dybsorte baggrunde</string>
+    <string name="key_borders">Tastegrænser</string>
+    <string name="day_night_mode">Auto dag/nat-tilstand</string>
+    <string name="day_night_mode_summary">Udseende følger systemindstillinger</string>
+    <string name="abbreviation_unit_minutes"><xliff:g id="MINUTES">%s</xliff:g>min.</string>
+    <string name="spell_checker_service_name">OpenBoard-stavekontrol</string>
+    <string name="show_hints">Vis tastetips</string>
+    <string name="number_row">Talrække</string>
+    <string name="number_row_summary">Vis altid talrækken</string>
+    <string name="prefs_keyboard_height_scale">Skala for tastaturets højde</string>
+    <string name="show_emoji_key">Emoji-tast</string>
+    <string name="theme_family">Temafamilie</string>
+    <string name="theme_variant">Temavariant</string>
+    <string name="prefs_long_press_keyboard_to_change_lang">Skift inputmetode med mellemrumstasten</string>
+    <string name="prefs_long_press_keyboard_to_change_lang_summary">Langt tryk på mellemrumstasten vil åbne menuen til valg af inputmetode</string>
+    <string name="prefs_resize_keyboard">Aktivér ændring af tastaturets størrelse</string>
+    <string name="android_spell_checker_settings">Indstillinger for OpenBoard-stavekontrol</string>
+    <string name="autospace_after_punctuation_summary">Indsæt automatisk mellemrum efter tegnsætning, når du skriver et nyt ord</string>
+    <string name="space_trackpad">Pegefelt på mellemrumstasten</string>
+    <string name="autospace_after_punctuation">Auto-mellemrum efter tegnsætning</string>
+    <string name="subtype_with_layout_bn_BD"><xliff:g id="LANGUAGE_NAME" example="Bangla">%s</xliff:g> (Akkhor)</string>
+    <string name="amoled_mode_summary">Kan reducere strømforbruget afhængigt af enhedens skærmteknologi</string>
+    <string name="subtype_no_language_workman">Alfabet (Workman)</string>
+    <string name="ime_settings">OpenBoard-indstillinger</string>
+    <string name="settings_category_input">Input</string>
+    <string name="settings_category_additional_keys">Yderligere taster</string>
+    <string name="settings_category_miscellaneous">Diverse</string>
+    <string name="show_clipboard_key">Udklipsholder-tast</string>
+    <string name="delete_swipe">Swipe-sletning</string>
+    <string name="delete_swipe_summary">Udfør et swipe fra slet-tasten for at vælge og fjerne større dele af teksten på én gang</string>
+    <string name="space_trackpad_summary">Stryg på mellemrumstasten for at flytte markøren</string>
+    <string name="prefs_force_incognito_mode">Gennemtving inkognitotilstand</string>
+    <string name="prefs_force_incognito_mode_summary">Deaktiver indlæring af nye ord</string>
+    <string name="more_keys_strip_description">Flere taster</string>
+    <string name="show_hints_summary">Vis tips med lange tryk</string>
 </resources>

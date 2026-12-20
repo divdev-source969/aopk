@@ -1,5 +1,3 @@
-AOPK is a fork of FlorisBoard (https://github.com/florisboard/florisboard),
-Copyright (C) 2022-2025 The FlorisBoard Contributors, licensed under the
-Apache License, Version 2.0. See LICENSE.
-
-Changes in AOPK: application ID and name, CI workflow, and UI/theme changes.
+AOPK is a fork of OpenBoard (https://github.com/openboard-team/openboard), GPL-3.0.
+OpenBoard is based on the AOSP Keyboard (LatinIME), Apache-2.0, and includes code from many contributors.
+See LICENSE (GPL-3.0). Changes in AOPK: app ID and name, frosted-glass theme, window blur, CI workflow.

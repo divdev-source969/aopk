@@ -1,339 +1,234 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
-    <string name="app_name">FlorisBoard</string>
-    <string name="key__phone_pause" comment="Label for the Pause key in the telephone keyboard layout">השהה</string>
-    <string name="key__phone_wait" comment="Label for the Wait key in the telephone keyboard layout">המתן</string>
-    <string name="key_popup__threedots_alt" comment="Content description for the three-dots icon in a key popup">סמל שלוש הנקודות. אם מוצג, מציין שניתן להשתמש באותיות נוספות בעזרת לחיצה ארוכה.</string>
-    <!-- One-handed strings -->
-    <string name="one_handed__close_btn_content_description" comment="Content description for the one-handed close button">סגור מצב שימוש ביד אחת.</string>
-    <string name="one_handed__move_start_btn_content_description" comment="Content description for the one-handed move to left button">הזז את המקלדת שמאלה.</string>
-    <string name="one_handed__move_end_btn_content_description" comment="Content description for the one-handed move to right button">הזז את המקלדת ימינה.</string>
-    <!-- Media strings -->
-    <string name="settings__media__title">אימוג\'ים</string>
-    <string name="media__tab__emojis" comment="Tab description for emojis in the media UI">אימוג\'ים</string>
-    <string name="media__tab__emoticons" comment="Tab description for emoticons in the media UI">סמלי הבעה</string>
-    <string name="media__tab__kaomoji" comment="Tab description for kaomoji in the media UI">קמוג\'י</string>
-    <string name="prefs__media__emoji_preferred_skin_tone">גוון עור אמוג\'י מועדף</string>
-    <string name="prefs__media__emoji_preferred_hair_style">סגנון שיער אמוג\'י מועדף</string>
-    <string name="prefs__media__emoji_history__title" comment="Preference group title">היסטוריית אימוג\'י</string>
-    <string name="prefs__media__emoji_history_enabled" comment="Preference title">הפעל היסטוריית אמוג\'י</string>
-    <string name="prefs__media__emoji_history_enabled__summary" comment="Preference summary">שמור אימוג\'י שנעשה בהם שימוש לאחרונה לגישה מהירה</string>
-    <string name="prefs__media__emoji_history_pinned_update_strategy" comment="Preference title">עדכון אסטרטגיית (מוצמד)</string>
-    <string name="prefs__media__emoji_history_recent_update_strategy" comment="Preference title">עדכון אסטרטגיה (אחרונים)</string>
-    <string name="prefs__media__emoji_history_max_size">מקסימום פריטים לשמירה</string>
-    <string name="prefs__media__emoji_history_pinned_reset">אפס אמוג\'י מוצמד</string>
-    <string name="prefs__media__emoji_history_reset">אפס את האימוג\'ים האחרונים</string>
-    <string name="prefs__media__emoji_suggestion__title" comment="Preference group title">הצעות אמוג\'י</string>
-    <string name="prefs__media__emoji_suggestion_enabled" comment="Preference title">אפשר הצעות אמוג\'י</string>
-    <string name="prefs__media__emoji_suggestion_enabled__summary" comment="Preference summary">ספק הצעות אמוג\'י בזמן ההקלדה</string>
-    <string name="prefs__media__emoji_suggestion_type" comment="Preference title">סוג טריגר</string>
-    <string name="prefs__media__emoji_suggestion_update_history" comment="Preference title">עדכן את היסטוריית האימוג\'י</string>
-    <string name="prefs__media__emoji_suggestion_update_history__summary" comment="Preference summary">קבלת הצעות אימוג\'י והוסף אותם להיסטוריית האימוג\'י</string>
-    <string name="prefs__media__emoji_suggestion_candidate_show_name" comment="Preference title">הצג שם אימוגי</string>
-    <string name="prefs__media__emoji_suggestion_candidate_show_name__summary" comment="Preference summary">הצעות אמוג\'י מציגות את שמם לצד האימוג\'י</string>
-    <string name="prefs__media__emoji_suggestion_query_min_length" comment="Preference title">אורך שאילתה מינימלי</string>
-    <string name="prefs__media__emoji_suggestion_candidate_max_count" comment="Preference title">ספירת מועמדים מקסימלית</string>
-    <!-- Emoji strings -->
-    <string name="emoji__category__smileys_emotion" comment="Emoji category name">סמיילים ורגשות</string>
-    <string name="emoji__category__people_body" comment="Emoji category name">אנשים וחלקי גוף</string>
-    <string name="emoji__category__animals_nature" comment="Emoji category name">חיות וטבע</string>
-    <string name="emoji__category__food_drink" comment="Emoji category name">מזון &amp; ומשקאות</string>
-    <string name="emoji__category__travel_places" comment="Emoji category name">נסיעות ומקומות</string>
-    <string name="emoji__category__activities" comment="Emoji category name">פעילויות</string>
-    <string name="emoji__category__objects" comment="Emoji category name">אובייקטים</string>
-    <string name="emoji__category__symbols" comment="Emoji category name">סמלים</string>
-    <string name="emoji__category__flags" comment="Emoji category name">דגלים</string>
-    <string name="emoji__history__empty_message" comment="Message if the emoji history is empty">לא נמצאו אמוג\'י בשימוש לאחרונה. ברגע שתתחיל להקליד אימוג\'י הם יופיעו כאן אוטומטית.</string>
-    <string name="emoji__history__phone_locked_message" comment="Message to show if phone is locked">כדי לגשת להיסטוריית האמוג׳י שלך, קודם יש לפתוח את נעילת המכשיר.</string>
-    <string name="emoji__history__usage_tip" comment="Feature discoverability for actions of emoji history">טיפ מקצועי: לחץ לחיצה ארוכה על אימוג\'י בהיסטוריית האימוג\'י כדי להצמיד או להסיר אותם!</string>
-    <string name="emoji__history__removal_success_message" comment="Toast message if user has used the delete action on an emoji in the emoji history">הוסר {emoji} מהיסטוריית האימוג\'י</string>
-    <string name="emoji__history__pinned">הוצמד</string>
-    <string name="emoji__history__recent">לאחרונה</string>
-    <!-- Quick action strings -->
-    <string name="quick_action__arrow_up" comment="Please mind the limited available space for the quick action strings">חץ למעלה</string>
-    <string name="quick_action__arrow_up__tooltip">ביצוע חץ למעלה</string>
-    <string name="quick_action__arrow_down" comment="Please mind the limited available space for the quick action strings">חץ למטה</string>
-    <string name="quick_action__arrow_down__tooltip">ביצוע חץ למטה</string>
-    <string name="quick_action__arrow_left" comment="Please mind the limited available space for the quick action strings">חץ שמאלי</string>
-    <string name="quick_action__arrow_left__tooltip">ביצוע חץ שמאלה</string>
-    <string name="quick_action__arrow_right" comment="Please mind the limited available space for the quick action strings">חץ ימינה</string>
-    <string name="quick_action__arrow_right__tooltip">ביצוע חץ ימינה</string>
-    <string name="quick_action__clipboard_clear_primary_clip" comment="Please mind the limited available space for the quick action strings">נקה לוח ראשי</string>
-    <string name="quick_action__clipboard_clear_primary_clip__tooltip">בצע ניקוי לוח ראשי</string>
-    <string name="quick_action__clipboard_copy" comment="Please mind the limited available space for the quick action strings">העתק</string>
-    <string name="quick_action__clipboard_copy__tooltip">בצע העתקה מהלוח</string>
-    <string name="quick_action__clipboard_cut" comment="Please mind the limited available space for the quick action strings">גזור</string>
-    <string name="quick_action__clipboard_cut__tooltip">בצע גזירה מהלוח</string>
-    <string name="quick_action__clipboard_paste" comment="Please mind the limited available space for the quick action strings">הדבק</string>
-    <string name="quick_action__clipboard_paste__tooltip">בצע הדבקה מהלוח</string>
-    <string name="quick_action__clipboard_select_all" comment="Please mind the limited available space for the quick action strings">בחר הכל</string>
-    <string name="quick_action__clipboard_select_all__tooltip">בצע בחירה בהכל מהלוח</string>
-    <string name="quick_action__ime_ui_mode_clipboard" comment="Please mind the limited available space for the quick action strings">לוח הדבקה</string>
-    <string name="quick_action__ime_ui_mode_clipboard__tooltip">אפשר היסטוריה של הלוח</string>
-    <string name="quick_action__ime_ui_mode_media" comment="Please mind the limited available space for the quick action strings">אמוג\'י</string>
-    <string name="quick_action__ime_ui_mode_media__tooltip">לפתוח אימוג\'י לוח</string>
-    <string name="quick_action__language_switch" comment="Please mind the limited available space for the quick action strings">החלף שפה</string>
-    <string name="quick_action__language_switch__tooltip">בצע החלפת שפה</string>
-    <string name="quick_action__settings" comment="Please mind the limited available space for the quick action strings">הגדרות</string>
-    <string name="quick_action__settings__tooltip">לפתוח הגדרות</string>
-    <string name="quick_action__undo" comment="Please mind the limited available space for the quick action strings">בטל</string>
-    <string name="quick_action__undo__tooltip">בטל את השינוי האחרון</string>
-    <string name="quick_action__redo" comment="Please mind the limited available space for the quick action strings">בצע שוב</string>
-    <string name="quick_action__redo__tooltip">החזר את השינוי האחרון</string>
-    <string name="quick_action__toggle_actions_overflow" comment="Please mind the limited available space for the quick action strings">עוד פעולות</string>
-    <string name="quick_action__toggle_actions_overflow__tooltip">להראות או להחביא פעולות נוספות</string>
-    <string name="quick_action__toggle_incognito_mode" comment="Please mind the limited available space for the quick action strings">גלישה בסתר</string>
-    <string name="quick_action__toggle_incognito_mode__tooltip">הפעל גלישה בסתר</string>
-    <string name="quick_action__toggle_autocorrect" comment="Please mind the limited available space for the quick action strings">תיקון אוטומט</string>
-    <string name="quick_action__toggle_autocorrect__tooltip">מתג תיקון אוטומטי</string>
-    <string name="quick_action__voice_input" comment="Please mind the limited available space for the quick action strings">קלט קולי</string>
-    <string name="quick_action__voice_input__tooltip" comment="IME stands for Input Method Editor and is indirectly equivalent to 'keyboard'.">לפתוח ספק קלט קולי</string>
-    <string name="quick_action__one_handed_mode" comment="Please mind the limited available space for the quick action strings">ביד אחת</string>
-    <string name="quick_action__one_handed_mode__tooltip">מתג מצב יד-אחת</string>
-    <string name="quick_action__drag_marker" comment="This action is only used as a placeholder in the actions editor drag and drop screen and only visible in debug mode">סמן גרור</string>
-    <string name="quick_action__drag_marker__tooltip" comment="This action is only used as a placeholder in the actions editor drag and drop screen and only visible in debug mode">מקום נוכחי של סמן גרירה</string>
-    <string name="quick_action__noop" comment="Noop=no operation; this action is only used as a placeholder in the actions editor drag and drop screen">כלום</string>
-    <string name="quick_action__noop__tooltip" comment="Noop=no operation; this action is only used as a placeholder in the actions editor drag and drop screen">שום פעולה</string>
-    <string name="quick_actions_overflow__customize_actions_button">סדר פעולות</string>
-    <string name="quick_actions_editor__header">התאם אישית סדר פעולות</string>
-    <string name="quick_actions_editor__subheader_sticky_action">פעולה דביקה({n})</string>
-    <string name="quick_actions_editor__subheader_dynamic_actions">פעולה דינאמית({n})</string>
-    <string name="quick_actions_editor__subheader_hidden_actions">פעולה מוסתרת({n})</string>
-    <string name="select_subtype_panel__header">בחר תת-סוג</string>
-    <!-- Incognito mode strings -->
-    <string name="incognito_mode__toast_after_enabled">מצב גלישה בסתר כרגע מופעל\n\n{app_name} לא ילמד מילים מהקלט שלך בזמן שמצב זה פעיל</string>
-    <string name="incognito_mode__toast_after_disabled">מצב גלישה בסתר מושבת כרגע לפי ברירת מחדל</string>
-    <!-- Settings UI strings -->
-    <string name="settings__title" comment="Title of Settings">הגדרות</string>
-    <string name="settings__preview_keyboard" comment="Hint for try your setup box">תנסו את ההגדרות שלכם</string>
-    <string name="settings__help" comment="General label for help buttons in Settings">עזרה</string>
-    <string name="settings__default" comment="General string which is used when a preference has the default value set">ברירת מחדל</string>
-    <string name="settings__system_default" comment="General string which is used when a preference has the system default value set">ברירת המחדל של המערכת</string>
-    <string name="settings__home__title" comment="Title of the Home screen">ברוכים הבאים ל{app_name}</string>
-    <string name="settings__home__ime_not_enabled" comment="Error message shown in Home fragment when FlorisBoard is not enabled in the system">FlorisBoard אינו מופעל במערכת ולכן לא יהיה זמין כשיטת קלט בעת בחירת סוג המלקדת. לחץ כאן כדי לפתור תקלה זו.</string>
-    <string name="settings__home__ime_not_selected" comment="Warning message shown in Home fragment when FlorisBoard is not selected as the default keyboard">FlorisBoard לא הוגדר כמקלדת ברירת המחדל. לחיצה כאן תאפשר לפתור תקלה זו.</string>
-    <string name="settings__localization__title" comment="Title of languages and Layout screen">שפות &amp; פריסות</string>
-    <string name="settings__localization__display_language_names_in__label" comment="Label of Display language names in preference">הציגו שם שפה ב</string>
-    <string name="settings__localization__display_keyboard_labels_in_subtype_language" comment="Label of Display keyboard labels in subtype language preference">הצגת תוויות מקלדת בשפת תת-סוג</string>
-    <string name="settings__localization__group_subtypes__label" comment="Label of subtypes group">תת-סוג</string>
-    <string name="settings__localization__subtype_add_title" comment="Title of subtype dialog when adding a new subtype">הוסף תת-סוג</string>
-    <string name="settings__localization__language_pack_title" comment="Title of the language pack manager screen for managing installed and custom language packs">נהל ערכות שפה מותקנות</string>
-    <string name="settings__localization__language_pack_summary" comment="Summary of preference item for adding a new language pack">ניסויי: נהל הרחבות שהוסיפו תמיכה לשפות ספציפיות (סינית על בסיס צורה קלט לעת עתה)</string>
-    <string name="settings__localization__subtype_edit_title" comment="Title of subtype dialog when editing an existing subtype">ערוך תת-סוג</string>
-    <string name="settings__localization__subtype_locale" comment="Label for locale dropdown in subtype dialog">שפה ראשית</string>
-    <string name="settings__localization__subtype_popup_mapping" comment="Label for popup mapping dropdown in subtype screen">מיפוי קופץ</string>
-    <string name="settings__localization__subtype_characters_layout" comment="Label for layout dropdown in subtype dialog">מערך אותיות</string>
-    <string name="settings__localization__subtype_suggestion_provider" comment="Label for suggestion provider dropdown in subtype dialog">מנוע הצעות</string>
-    <string name="settings__localization__subtype_symbols_layout" comment="Label for layout dropdown in subtype dialog">סמלים פריסה ראשית</string>
-    <string name="settings__localization__subtype_symbols2_layout" comment="Label for layout dropdown in subtype dialog">סמלים פריסה משנית</string>
-    <string name="settings__localization__subtype_composer" comment="Label for composer dropdown in subtype dialog.">מחבר</string>
-    <string name="settings__localization__subtype_currency_set" comment="Label for currency set dropdown in subtype dialog. 'set' is used as a noun here and can be compared to a group of elements (in this case currency symbols).">הגדרות מטבע</string>
-    <string name="settings__localization__subtype_numeric_layout" comment="Label for layout dropdown in subtype dialog">פריסה מספרית</string>
-    <string name="settings__localization__subtype_numeric_advanced_layout" comment="Label for layout dropdown in subtype dialog">פריסה מספרית (מתקדם)</string>
-    <string name="settings__localization__subtype_numeric_row_layout" comment="Label for layout dropdown in subtype dialog">פריסת שורת מספרים</string>
-    <string name="settings__localization__subtype_phone_layout" comment="Label for layout dropdown in subtype dialog">טלפון מערך ראשי</string>
-    <string name="settings__localization__subtype_phone2_layout" comment="Label for layout dropdown in subtype dialog">טלפון מערך משני</string>
-    <string name="settings__localization__subtype_select_locale" comment="Subtype select language title">בחר שפה</string>
-    <string name="settings__localization__subtype_search_locale_placeholder" comment="Subtype search language placeholder">חפש שפה</string>
-    <string name="settings__localization__subtype_search_locale_not_found" comment="Subtype search language not found">לא מצאתי שפה מתאימה ל\"{search_term}\".</string>
-    <string name="settings__localization__subtype_select_placeholder" comment="Subtype dialog select value placeholder (&amp;#8210; is a hyphen character)">&#8210; בחר &#8210;</string>
-    <string name="settings__localization__subtype_summary" comment="Subtype summary">{characters_name}/{symbols_name}/{currency_set_name}</string>
-    <string name="settings__localization__suggested_subtype_presets" comment="Suggested presets title">תתי סוג מוצעים</string>
-    <string name="settings__localization__suggested_subtype_presets_none_found" comment="Suggested presets none found">אין הצעות מוגדרות זמינות. השתמש בלחצן למטה כדי להציג את כל הגדרות המשנה.</string>
-    <string name="settings__localization__subtype_presets" comment="Subtype presets dialog title">תת סוג מוגדר</string>
-    <string name="settings__localization__subtype_presets_view_all" comment="View all presets button">הצג הכל</string>
-    <string name="settings__localization__subtype_no_subtypes_configured_warning" comment="Warning message that no subtype has been defined">נראה שלא הגדרת שום תת-סוג. לכן יהיה שימוש בתת-סוג אנגלית/QWERTY!</string>
-    <string name="settings__localization__subtype_error_already_exists" comment="Error message shown in subtype dialog when a subtype to add already exists">תת הסוג הזה כבר קיים!</string>
-    <string name="settings__localization__subtype_error_fields_no_value" comment="Error message shown in subtype editor if at least one field is set to '- select -' (means no value specified)">לפחות בשדה אחד לא נבחר ערך. אנא בחר ערך עבור השדה/ות</string>
-    <string name="settings__localization__subtype_error_layout_not_installed" comment="Error message shown in subtype list when a layout is not installed, where %s will be replaced by the layout ID">{layout_id} (לא מותקן)</string>
-    <string name="settings__localization__group_layouts__label" comment="Label of layouts group">פריסות</string>
-    <string name="settings__localization__subtype_delete_confirmation_title" comment="Title of the subtype delete confirmation dialog">אישור מחיקה</string>
-    <string name="settings__localization__subtype_delete_confirmation_warning" comment="Warning message in the confirmation dialog to confirm the user's intent to delete">האם אתה בטוח שברצונך למחוק את תת-הסוג הזה?</string>
-    <string name="settings__theme__title" comment="Title of the Theme screen">ערכת נושא</string>
-    <string name="pref__theme__mode__label" comment="Label of the theme mode preference">מצב ערכת נושא</string>
-    <string name="pref__theme__sunrise_time__label" comment="Label of the sunrise time preference">זמן זריחה</string>
-    <string name="pref__theme__sunset_time__label" comment="Label of the sunset time preference">זמן שקיעה</string>
-    <string name="pref__theme__day" comment="Label of the day group (day means light theme)">ערכת נושא למצב יום</string>
-    <string name="pref__theme__night" comment="Label of the night group (night means dark theme)">ערכת נושא למצב לילה</string>
-    <string name="pref__theme__theme_accent_color__label" comment="Label of accent color preference in Theme">        צבע עיצוב (Material you themes)
-    </string>
-    <string name="settings__theme_manager__title_manage" comment="Title of the theme manager screen for managing installed and custom themes">נהל ערכות נושא מותקנות</string>
-    <string name="pref__theme__source_assets" comment="Label for the theme source field">נכסי אפליקצית FlorisBoard</string>
-    <string name="pref__theme__source_internal" comment="Label for the theme source field">אחסון פנימי</string>
-    <string name="pref__theme__source_external" comment="Label for the theme source field">ספק חיצוני</string>
-    <string name="settings__theme_manager__title_day" comment="Title of the theme manager screen for day theme selection">בחר ערכת נושא של יום</string>
-    <string name="settings__theme_manager__title_night" comment="Title of the theme manager screen for night theme selection">בחר ערכת נושא לילית</string>
-    <string name="settings__theme_editor__fine_tune__title">כיוונון העורך</string>
-    <string name="settings__theme_editor__fine_tune__level">רמת עריכה</string>
-    <string name="settings__theme_editor__fine_tune__color_representation">ייצוג צבעים</string>
-    <string name="settings__theme_editor__fine_tune__display_kbd_after_dialogs">הצגת מקלדת אחרי החלוניות</string>
-    <string name="settings__theme_editor__add_rule">הוספת כלל</string>
-    <string name="settings__theme_editor__edit_rule">עריכת כלל</string>
-    <string name="settings__theme_editor__no_rules_defined">לגיליון סגנונות זה אין כללים מוגדרים. הוסף כלל כדי להתחיל בהתאמה אישית של גיליון הסגנונות הזה.</string>
-    <string name="settings__theme_editor__rule_already_exists">כלל גיליון סגנונות זה כבר מוגדר.</string>
-    <string name="settings__theme_editor__rule_name">אלמנט / ביאור</string>
-    <string name="settings__theme_editor__rule_codes">קודי מפתח יעד</string>
-    <string name="settings__theme_editor__rule_groups">קבוצות</string>
-    <string name="settings__theme_editor__rule_modes">מצבי יעד (שכבות)</string>
-    <string name="settings__theme_editor__rule_shift_states">מצבי הזזת יעד</string>
-    <string name="settings__theme_editor__rule_selectors">כלי בחירה</string>
-    <string name="settings__theme_editor__add_code">הוסף קוד מפתח</string>
-    <string name="settings__theme_editor__edit_code">ערוך מפתח קוד</string>
-    <string name="settings__theme_editor__no_codes_defined">החל כלל על כל רכיבי היעד.</string>
-    <string name="settings__theme_editor__no_enum_value_to_add_anymore">כל הערכים האפשריים נוספו.</string>
-    <string name="settings__theme_editor__code_already_exists">מפתח זה כבר מוגדר.</string>
-    <string name="settings__theme_editor__code_invalid">קוד מפתח זה אינו תקף. ודא שקוד המפתח נמצא בטווח של {c_min} עד {c_max} עבור תווים או {i_min} עד {i_max} עבור מפתחות מיוחדים פנימיים.</string>
-    <string name="settings__theme_editor__code_placeholder">קוד</string>
-    <string name="settings__theme_editor__code_recording_help_text">כדי למצוא קוד של מקש, השתמשו בכפתור שליד שדה הזנת הקוד. לאחר הפעלתו, הוא ירשום את לחיצת המקש הבאה ויכניס את הקוד לשדה הקלט.</string>
-    <string name="settings__theme_editor__add_property">הוסף מאפיין</string>
-    <string name="settings__theme_editor__edit_property">עריכת מאפיין</string>
-    <string name="settings__theme_editor__property_already_exists">מאפיין עם שם זה כבר קיים בכללים הנוכחים.</string>
-    <string name="settings__theme_editor__property_name">שם מאפיין</string>
-    <string name="settings__theme_editor__property_value">ערך מאפיין</string>
-    <string name="settings__theme_editor__file_selector_dialog_title">בחר קובץ</string>
-    <string name="snygg__rule_annotation__font">גופן</string>
-    <string name="snygg__rule_annotation__font_name">שם גופן</string>
-    <string name="snygg__rule_element__root">רוט</string>
-    <string name="snygg__rule_element__window">חלון</string>
-    <string name="snygg__rule_element__key">מקש</string>
-    <string name="snygg__rule_element__clipboard_grid">רשת הלוח</string>
-    <string name="settings__keyboard__title" comment="Title of Keyboard preferences screen">מקלדת</string>
-    <string name="pref__keyboard__number_row__label" comment="Preference title">שורת המספרים</string>
-    <string name="pref__keyboard__hinted_number_row_mode__label" comment="Preference title">שורת מספרים מרומזת</string>
-    <string name="pref__keyboard__hinted_symbols_mode__label" comment="Preference title">סמלים מרומזים</string>
-    <string name="pref__keyboard__utility_key_enabled__label" comment="Preference title">הצג מפתח שירות</string>
-    <string name="pref__keyboard__utility_key_enabled__summary" comment="Preference summary">מראה מפתח שירות הניתן להגדרה לצד סרגל הרווח</string>
-    <string name="pref__keyboard__utility_key_action__label" comment="Preference title">פעולת מפתח השירות</string>
-    <string name="pref__keyboard__group_layout__label" comment="Preference group title">אופן תצוגה</string>
-    <string name="pref__keyboard__group_keypress__label" comment="Preference group title">לחיצת מקש</string>
-    <string name="pref__keyboard__popup_enabled__summary" comment="Preference summary">הצד חלונית בעת לחיצה על מקש</string>
-    <string name="pref__keyboard__long_press_delay__label" comment="Preference title">השהיית לחיצה מקש ארוכה</string>
-    <!-- Smartbar strings -->
-    <string name="settings__smartbar__title" comment="Title of Smartbar screen">שורה חכמה</string>
-    <string name="pref__smartbar__enabled__label" comment="Preference title">הפעל שורה חכמה</string>
-    <string name="pref__smartbar__enabled__summary" comment="Preference summary">יהיה ממוקם מעל המקלדת</string>
-    <!-- Typing strings -->
-    <string name="pref__suggestion__title" comment="Preference group title">הצעות</string>
-    <string name="pref__correction__title" comment="Preference group title">תיקונים</string>
-    <string name="pref__correction__auto_capitalization__label" comment="Preference title">שימוש אוטומטי באותיות גדולות</string>
-    <string name="pref__correction__auto_capitalization__summary" comment="Preference summary">הפוך אותיות לגדולות בהתחשב בהקשר של הקלט הנכוחי</string>
-    <string name="pref__correction__remember_caps_lock_state__label" comment="Preference title">זכור את מצב ה-Caps lock</string>
-    <string name="pref__correction__remember_caps_lock_state__summary" comment="Preference summary">Caps lock ישאר פעיל גם כאשר תעבור לשדה טקסט אחר</string>
-    <string name="pref__correction__double_space_period__label" comment="Preference title">רווח-כפול סוף משפט</string>
-    <string name="pref__correction__double_space_period__summary" comment="Preference summary">לחיצה על מקש הרווח פעמים תכניס נקודה ואחריה רווח</string>
-    <string name="pref__dictionary__enable_system_user_dictionary__label" comment="Preference title">אפשר מילון משתמשי מערכת</string>
-    <string name="pref__dictionary__enable_system_user_dictionary__summary" comment="Preference summary">הצע מילים המאוחסנות במילון משתמשי המערכת</string>
-    <string name="pref__dictionary__manage_system_user_dictionary__label" comment="Preference title">נהל את מילון משתמשי המערכת</string>
-    <string name="pref__dictionary__manage_system_user_dictionary__summary" comment="Preference summary">הוסף, הצג והסר ערכים עבור מילון המשתמשים במערכת</string>
-    <string name="pref__dictionary__enable_internal_user_dictionary__label" comment="Preference title">אפשר מילון משתמשים פנימי</string>
-    <string name="pref__dictionary__enable_internal_user_dictionary__summary" comment="Preference summary">הצע מילים המאוחסנות במילון המשתמש הפנימי</string>
-    <string name="settings__udm__title_floris" comment="Title of the User Dictionary Manager activity for internal">מילון משתמשים פנימי</string>
-    <string name="settings__udm__title_system" comment="Title of the User Dictionary Manager activity for system">מילון משתמשי מערכת</string>
-    <string name="settings__udm__dictionary_import_success" comment="Message for dictionary import success">מילון המשתמש יובא בהצלחה!</string>
-    <string name="settings__udm__dictionary_export_success" comment="Message for dictionary export success">מילון משתמשים מיוצא בהצלחה!</string>
-    <string name="settings__gestures__title" comment="Title of Gestures screen">מחוות &amp; הקלדה גולשת</string>
-    <string name="pref__glide__title" comment="Preference group title">הקלדה גולשת</string>
-    <string name="pref__glide__enabled__summary" comment="Preference summary">הקלד מילה באמצעות החלקה של האצבע בין האותיות</string>
-    <string name="pref__glide__show_trail__summary" comment="Preference summary">יעלם אחרי כל מילה</string>
-    <string name="pref__glide_preview_refresh_delay">תצוגה מקדימה של עיכוב רענון</string>
-    <string name="pref__gestures__general_title" comment="Preference group title">מחוות כלליות</string>
-    <string name="pref__gestures__space_bar_title" comment="Preference group title">מחוות סרגל רווח</string>
-    <string name="pref__gestures__other_title" comment="Preference group title">מחוות אחרות / ספי מחווה</string>
-    <string name="pref__gestures__swipe_up__label" comment="Preference title">החלק למעלה</string>
-    <string name="pref__gestures__swipe_down__label" comment="Preference title">החלק למטה</string>
-    <string name="pref__gestures__swipe_left__label" comment="Preference title">החלק שמאלה</string>
-    <string name="pref__gestures__swipe_right__label" comment="Preference title">החלק ימינה</string>
-    <string name="pref__gestures__space_bar_swipe_up__label" comment="Preference title">החלקה למעלה על מקש הרווח</string>
-    <string name="pref__gestures__space_bar_swipe_left__label" comment="Preference title">החלקה שמאלה על מקש הרווח</string>
-    <string name="pref__gestures__space_bar_swipe_right__label" comment="Preference title">החלקה ימינה על מקש הרווח</string>
-    <string name="pref__gestures__space_bar_long_press__label" comment="Preference title">הצג בורר שיטות קלט</string>
-    <string name="pref__gestures__delete_key_swipe_left__label" comment="Preference title">החלקה שמאלה על מקש ה-Delete</string>
-    <string name="pref__gestures__swipe_velocity_threshold__label" comment="Preference title">סף מהירות החלקה</string>
-    <string name="pref__gestures__swipe_distance_threshold__label" comment="Preference title">סף מרחק החלקה</string>
-    <!-- About UI strings -->
-    <string name="about__title" comment="Title of About activity">אודות</string>
-    <string name="about__app_icon_content_description" comment="Content description of app icon in About">סמל האפליקציה של FlorisBoard</string>
-    <string name="about__view_licenses" comment="Label of View licenses button in About">רישיונות קוד פתוח</string>
-    <string name="about__view_privacy_policy" comment="Label of View privacy policy button in About">מדיניות פרטיות</string>
-    <string name="about__view_source_code" comment="Label of View source code button in About">קוד מקור</string>
-    <string name="about__license__title" comment="Title of Open-source licenses dialog">רישיונות קוד פתוח</string>
-    <string name="about__version_copied__title" comment="Title of the toast for copying the version string">הגרסה הועתקה ללוח</string>
-    <string name="about__privacy_policy__title" comment="Preference title">מדיניות פרטיות</string>
-    <!-- Setup UI strings -->
-    <string name="setup__title" comment="Title of Setup">ברוכים הבאים!</string>
-    <string name="setup__footer__privacy_policy" comment="Privacy policy label for URL">מדיניות פרטיות</string>
-    <!-- Physical keyboard -->
-    <!-- Back up & Restore -->
-    <!-- Crash Dialog strings -->
-    <string name="crash_dialog__title" comment="Title of crash dialog">FlorisBoard דוח שגיאה</string>
-    <string name="crash_dialog__description" comment="Description of crash dialog">מצטער על אי הנוחות, אך FlorisBoard קרס בגלל שגיאה לא צפויה.</string>
-    <string name="crash_dialog__copy_to_clipboard" comment="Label of Copy to clipboard button in crash dialog">העתק ללוח המערכת</string>
-    <string name="crash_dialog__close" comment="Label of Close button in crash dialog">סגור</string>
-    <string name="crash_notification_channel__title" comment="Title of crash notification channel">FlorisBoard דוח שגיאה</string>
-    <string name="crash_once_notification__title" comment="Title of the notification for a single crash">FlorisBoard הפסיק לעבוד…</string>
-    <string name="crash_once_notification__body" comment="Body of the notification for a single crash">לחץ להצגת פרטי השגיאה</string>
-    <string name="crash_multiple_notification__title" comment="Title of the notification for consecutive crashes">נראה שFlorisBoard מפסיק לעבוד שוב שוב…</string>
-    <string name="crash_multiple_notification__body" comment="Body of the notification for consecutive crashes">המקדלת הקומדת הוחזרה כדי למנוע לולאת קריסה אינסופית. לחץ כדי לראות את פרטי השגיאה</string>
-    <!-- Clipboard strings -->
-    <string name="clipboard__disabled__enable_button">אפשר היסטוריה של הלוח</string>
-    <string name="clipboard__group_other">אחר</string>
-    <string name="clip__clear_history">נקה היסטוריה</string>
-    <string name="clip__unpin_item">ביטול הצמדה של פריט</string>
-    <string name="clip__delete_item">מחק</string>
-    <string name="clip__paste_item">הדבק</string>
-    <string name="clip__back_to_text_input">חזרה להזנת טקסט</string>
-    <string name="clip__cant_paste">אפליקציה זו אינה מאפשרת הדבקת תוכן זה.</string>
-    <string name="pref__clipboard__enable_clipboard_history__label">אפשר היסטוריה של הלוח</string>
-    <string name="pref__clipboard__clean_up_old__label">נקה פריטים ישנים</string>
-    <string name="pref__clipboard__clean_up_after__label">נקה פריטים ישנים אחרי</string>
-    <string name="pref__clipboard__limit_history_size__label">הגבל את גודל ההיסטוריה</string>
-    <string name="pref__clipboard__max_history_size__label">גודל היסטוריה מקסימלי</string>
-    <!-- Devtools strings -->
-    <string name="devtools__enabled__label" comment="Label of Enable developer tools in Devtools">אפשר כלי מפתח</string>
-    <string name="devtools__enabled__summary" comment="Summary of Enable developer tools in Devtools">כלים שתוכננו במיוחד לצורך איתור באגים ופתרון בעיות</string>
-    <!-- Extension strings -->
-    <!-- Action strings -->
-    <string name="action__yes">כן</string>
-    <!-- Error strings (generic) -->
-    <string name="error__title">שגיאה</string>
-    <string name="error__details">פרטים</string>
-    <string name="error__invalid">שגוי</string>
-    <string name="error__snackbar_message">משהו השתבש</string>
-    <string name="error__snackbar_message_template">משהו השתבש: {error_message}</string>
-    <!-- General strings -->
-    <!-- Screen orientation strings -->
-    <!-- State strings -->
-    <string name="state__disabled">כבוי</string>
-    <!-- Enum label and description strings -->
-    <string name="enum__landscape_input_ui_mode__never_show" comment="Enum value label">לעולם אל תציג</string>
-    <string name="enum__landscape_input_ui_mode__always_show" comment="Enum value label">הצג תמיד</string>
-    <string name="enum__landscape_input_ui_mode__dynamically_show" comment="Enum value label">להציג באופן דינמי</string>
-    <string name="enum__swipe_action__no_action" comment="Enum value label">ללא פעולה</string>
-    <string name="enum__swipe_action__delete_characters_precisely" comment="Enum value label">מחיקת תווים בקפדנות</string>
-    <string name="enum__swipe_action__delete_words_precisely" comment="Enum value label">מחיקת מילים בקפדנות</string>
-    <string name="enum__swipe_action__hide_keyboard" comment="Enum value label">הסתרת מקשים</string>
-    <string name="enum__swipe_action__insert_space" comment="Enum value label">הוספת רווח</string>
-    <string name="enum__swipe_action__move_cursor_up" comment="Enum value label">העלאת סמן למעלה</string>
-    <string name="enum__swipe_action__move_cursor_down" comment="Enum value label">הורדת סמן למטה</string>
-    <string name="enum__swipe_action__move_cursor_left" comment="Enum value label">הזזת סמן שמאלה</string>
-    <string name="enum__swipe_action__move_cursor_right" comment="Enum value label">הזזת סמן ימינה</string>
-    <string name="enum__swipe_action__move_cursor_start_of_line" comment="Enum value label">הזזת הסמן לתחילת השורה</string>
-    <string name="enum__swipe_action__move_cursor_end_of_line" comment="Enum value label">הזזת הסמן לסוף השורה</string>
-    <string name="enum__swipe_action__shift" comment="Enum value label">Shift</string>
-    <string name="enum__swipe_action__redo" comment="Enum value label">ביצוע חוזר</string>
-    <string name="enum__swipe_action__undo" comment="Enum value label">הסגה</string>
-    <string name="enum__swipe_action__show_input_method_picker" comment="Enum value label">הצגת בורר שיטות קלט</string>
-    <string name="enum__swipe_action__switch_to_prev_keyboard" comment="Enum value label">החלפה למקלדת הקודמת</string>
-    <string name="enum__swipe_action__switch_to_prev_subtype" comment="Enum value label">החלפה לתת־הסוג הקודם</string>
-    <string name="enum__swipe_action__switch_to_next_subtype" comment="Enum value label">החלפה לתת־הסוג הבא</string>
-    <string name="enum__theme_mode__always_day" comment="Enum value label">תמיד בהיר</string>
-    <string name="enum__theme_mode__always_night" comment="Enum value label">תמיד כהה</string>
-    <string name="enum__theme_mode__follow_system" comment="Enum value label">כמו המערכת</string>
-    <string name="enum__theme_mode__follow_time" comment="Enum value label">לפי השעה</string>
-    <string name="enum__utility_key_action__switch_to_emojis" comment="Enum value label">מעבר לאימוג׳ים</string>
-    <string name="enum__utility_key_action__switch_language" comment="Enum value label">החלפת שפה</string>
-    <string name="enum__utility_key_action__switch_keyboard_app" comment="Enum value label">החלפת יישומון מקלדת</string>
-    <string name="enum__utility_key_action__dynamic_switch_language_emojis" comment="Enum value label">דינמי: מעבר לאימוג׳ים / החלפת שפה</string>
-    <!-- Unit strings (symbols) -->
-    <!-- Unit strings (written words) -->
+<!-- 
+/*
+**
+** Copyright 2008, The Android Open Source Project
+**
+** Licensed under the Apache License, Version 2.0 (the "License");
+** you may not use this file except in compliance with the License.
+** You may obtain a copy of the License at
+**
+**     http://www.apache.org/licenses/LICENSE-2.0
+**
+** Unless required by applicable law or agreed to in writing, software
+** distributed under the License is distributed on an "AS IS" BASIS,
+** WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+** See the License for the specific language governing permissions and
+** limitations under the License.
+*/
+ --><resources xmlns:android="http://schemas.android.com/apk/res/android" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="english_ime_input_options" msgid="3909945612939668554">"אפשרויות קלט"</string>
+    <string name="use_contacts_for_spellchecking_option_title" msgid="5374120998125353898">"חיפוש שמות של אנשי קשר"</string>
+    <string name="use_contacts_for_spellchecking_option_summary" msgid="8754413382543307713">"בודק האיות משתמש בערכים מרשימת אנשי הקשר שלך"</string>
+    <string name="vibrate_on_keypress" msgid="5258079494276955460">"רטט בלחיצה על מקשים"</string>
+    <string name="sound_on_keypress" msgid="6093592297198243644">"צלילים בעת לחיצה על מקשים"</string>
+    <string name="popup_on_keypress" msgid="123894815723512944">"חלון קופץ בלחיצה על מקש"</string>
+    <string name="settings_screen_preferences" msgid="2696713156722014624">"העדפות"</string>
+    <string name="settings_screen_accounts" msgid="2786418968536696670">"חשבונות ופרטיות"</string>
+    <string name="settings_screen_appearance" msgid="7358046399111611615">"מראה ופריסות"</string>
+    <string name="settings_screen_gesture" msgid="8826372746901183556">"הקלדה רציפה"</string>
+    <string name="settings_screen_correction" msgid="1616818407747682955">"תיקון טקסט"</string>
+    <string name="settings_screen_advanced" msgid="7472408607625972994">"אפשרויות מתקדמות"</string>
+    <string name="settings_screen_theme" msgid="2137262503543943871">"עיצוב"</string>
+    <string name="enable_split_keyboard" msgid="4177264923999493614">"הפעל מקלדת מפוצלת"</string>
+    <string name="include_other_imes_in_language_switch_list" msgid="4533689960308565519">"עבור לשיטות קלט אחרות"</string>
+    <string name="include_other_imes_in_language_switch_list_summary" msgid="840637129103317635">"מתג החלפת השפה מכסה גם שיטות קלט אחרות"</string>
+    <string name="show_language_switch_key" msgid="5915478828318774384">"מתג החלפת שפה"</string>
+    <string name="show_language_switch_key_summary" msgid="7343403647474265713">"הצג כאשר ניתן להשתמש בשפות קלט מרובות"</string>
+    <string name="key_preview_popup_dismiss_delay" msgid="6213164897443068248">"עיכוב בסגירת חלון קופץ של מקש"</string>
+    <string name="key_preview_popup_dismiss_no_delay" msgid="2096123151571458064">"ללא עיכוב"</string>
+    <string name="key_preview_popup_dismiss_default_delay" msgid="2166964333903906734">"ברירת מחדל"</string>
+    <string name="abbreviation_unit_milliseconds" msgid="8700286094028323363">"<xliff:g id="MILLISECONDS">%s</xliff:g> אלפ\' שניה"</string>
+    <string name="settings_system_default" msgid="6268225104743331821">"ברירת מחדל של המערכת"</string>
+    <string name="use_contacts_dict" msgid="4435317977804180815">"הצע שמות של אנשי קשר"</string>
+    <string name="use_contacts_dict_summary" msgid="6599983334507879959">השתמש בשמות מרשימת אנשי הקשר עבור הצעות ותיקונים</string>
+    <string name="use_personalized_dicts" msgid="5167396352105467626">"הצעות מותאמות אישית"</string>
+    <string name="enable_metrics_logging" msgid="5506372337118822837">לְשַׁפֵּר <xliff:g id="APPLICATION_NAME" example="Android Keyboard">%s</xliff:g></string>
+    <string name="use_double_space_period" msgid="8781529969425082860">"רווח כפול לנקודה"</string>
+    <string name="use_double_space_period_summary" msgid="6532892187247952799">"הקשה פעמיים על מקש הרווח מזינה נקודה ואחריה רווח"</string>
+    <string name="auto_cap" msgid="1719746674854628252">"אותיות רישיות באופן אוטומטי"</string>
+    <string name="auto_cap_summary" msgid="7934452761022946874">"השתמש באות גדולה במילה הראשונה של כל משפט"</string>
+    <string name="edit_personal_dictionary" msgid="3996910038952940420">"מילון אישי"</string>
+    <string name="configure_dictionaries_title" msgid="4238652338556902049">"תוספי מילונים"</string>
+    <string name="main_dictionary" msgid="4798763781818361168">"מילון ראשי"</string>
+    <string name="prefs_show_suggestions" msgid="8026799663445531637">"הצג הצעות לתיקונים"</string>
+    <string name="prefs_show_suggestions_summary" msgid="1583132279498502825">"הצג הצעות למילים בעת הקלדה"</string>
+    <string name="prefs_block_potentially_offensive_title" msgid="5078480071057408934">"חסימת מילים פוגעניות"</string>
+    <string name="prefs_block_potentially_offensive_summary" msgid="2371835479734991364">"אל תציע מילים שעלולות להיות פוגעניות"</string>
+    <string name="auto_correction" msgid="7630720885194996950">"תיקון אוטומטי"</string>
+    <string name="auto_correction_summary" msgid="5625751551134658006">"מקש הרווח ופיסוק מתקנים אוטומטית שגיאות הקלדה"</string>
+    <string name="auto_correction_threshold_mode_off" msgid="8470882665417944026">"כבוי"</string>
+    <string name="auto_correction_threshold_mode_modest" msgid="8788366690620799097">"מצומצם"</string>
+    <string name="auto_correction_threshold_mode_aggressive" msgid="7319007299148899623">"מחמיר"</string>
+    <string name="auto_correction_threshold_mode_very_aggressive" msgid="1853309024129480416">"מחמיר מאוד"</string>
+    <string name="bigram_prediction" msgid="1084449187723948550">"הצעות למילה הבאה"</string>
+    <string name="bigram_prediction_summary" msgid="3896362682751109677">"השתמש במילה הקודמת ביצירת הצעות"</string>
+    <string name="gesture_input" msgid="826951152254563827">"אפשר הקלדה רציפה"</string>
+    <string name="gesture_input_summary" msgid="9180350639305731231">"הזן מילה על ידי החלקת האצבע מאות לאות"</string>
+    <string name="gesture_preview_trail" msgid="3802333369335722221">"הצגת שובל תנועות"</string>
+    <string name="gesture_floating_preview_text" msgid="4443240334739381053">"תצוגה צפה דינמית"</string>
+    <string name="gesture_floating_preview_text_summary" msgid="4472696213996203533">"ראה את המילה המוצעת תוך כדי הזזת האצבע"</string>
+    <string name="gesture_space_aware" msgid="2078291600664682496">"הקלדה רציפה של משפט"</string>
+    <string name="gesture_space_aware_summary" msgid="4371385818348528538">"הזן רווחים במהלך התנועה על ידי החלקה אל מקש הרווח"</string>
+    <string name="voice_input" msgid="3583258583521397548">"מקש קלט קולי"</string>
+    <string name="voice_input_disabled_summary" msgid="6323489602945135165">"לא הופעלו שיטות של קלט קולי. בדוק את הגדרות השפה והקלט."</string>
+    <string name="configure_input_method" msgid="373356270290742459">"הגדרת שיטות קלט"</string>
+    <string name="language_selection_title" msgid="3666971864764478269">"שפות"</string>
+    <string name="help_and_feedback" msgid="5328219371839879161">"עזרה ומשוב"</string>
+    <string name="select_language" msgid="5709487854987078367">"שפות"</string>
+    <string name="hint_add_to_dictionary" msgid="2645988432867033007">"הקש שוב כדי לשמור"</string>
+    <string name="hint_add_to_dictionary_without_word" msgid="6710206006427574423">"הקש כאן כדי לשמור"</string>
+    <string name="has_dictionary" msgid="6071847973466625007">"מילון זמין"</string>
+    <string name="keyboard_layout" msgid="8451164783510487501">"עיצוב מקלדת"</string>
+    <string name="switch_accounts" msgid="3321216593719006162">"החלף חשבונות"</string>
+    <string name="no_accounts_selected" msgid="2073821619103904330">"לא נבחרו חשבונות"</string>
+    <string name="account_selected" msgid="2846876462199625974">משתמש כרגע ב- <xliff:g id="EMAIL_ADDRESS">%1$s</xliff:g></string>
+    <string name="account_select_ok" msgid="9141195141763227797">"אישור"</string>
+    <string name="account_select_cancel" msgid="5181012062618504340">"ביטול"</string>
+    <string name="account_select_sign_out" msgid="3299651159390187933">"צא"</string>
+    <string name="account_select_title" msgid="6279711684772922649">"בחר באיזה חשבון להשתמש"</string>
+    <string name="subtype_en_GB" msgid="88170601942311355">"אנגלית (בריטניה)"</string>
+    <string name="subtype_en_US" msgid="6160452336634534239">"אנגלית (ארה\"ב)"</string>
+    <string name="subtype_es_US" msgid="5583145191430180200">"ספרדית (ארצות הברית)"</string>
+    <string name="subtype_hi_ZZ" msgid="8860448146262798623">"אנגלית הודית"</string>
+    <string name="subtype_sr_ZZ" msgid="9059219552986034343">"סרבית (באותיות לטיניות)"</string>
+    <string name="subtype_with_layout_en_GB" msgid="1931018968641592304">אנגלית (בריטניה)‏ <xliff:g id="KEYBOARD_LAYOUT">%s</xliff:g>)</string>
+    <string name="subtype_with_layout_en_US" msgid="8809311287529805422">אנגלית (ארה\"ב) ‏<xliff:g id="KEYBOARD_LAYOUT">%s</xliff:g>)</string>
+    <string name="subtype_with_layout_es_US" msgid="510930471167541338">ספרדית (ארה\"ב) ‏<xliff:g id="KEYBOARD_LAYOUT">%s</xliff:g>)</string>
+    <string name="subtype_with_layout_hi_ZZ" msgid="6827402953860547044">אנגלית הודית <xliff:g id="KEYBOARD_LAYOUT">%s</xliff:g>)</string>
+    <string name="subtype_with_layout_sr_ZZ" msgid="2859024772719772407">סרבית ) <xliff:g id="KEYBOARD_LAYOUT">%s</xliff:g>)</string>
+    <string name="subtype_generic_traditional" msgid="8584594350973800586">"<xliff:g id="LANGUAGE_NAME">%s</xliff:g> (מסורתית)"</string>
+    <string name="subtype_generic_compact" msgid="3353673321203202922">"<xliff:g id="LANGUAGE_NAME">%s</xliff:g> (קומפקטית)"</string>
+    <string name="subtype_no_language" msgid="7137390094240139495">"ללא שפה (אלף-בית)"</string>
+    <string name="subtype_no_language_qwerty" msgid="244337630616742604">"‏אלף-בית (QWERTY)"</string>
+    <string name="subtype_no_language_qwertz" msgid="443066912507547976">"‏אלף-בית (QWERTZ)"</string>
+    <string name="subtype_no_language_azerty" msgid="8144348527575640087">"‏אלף-בית (AZERTY)"</string>
+    <string name="subtype_no_language_dvorak" msgid="1564494667584718094">"‏אלף-בית (Dvorak)"</string>
+    <string name="subtype_no_language_colemak" msgid="5837418400010302623">"‏אלף-בית (Colemak)"</string>
+    <string name="subtype_no_language_pcqwerty" msgid="5354918232046200018">"‏אלף-בית (PC)"</string>
+    <string name="subtype_emoji" msgid="7483586578074549196">"אמוג\'י"</string>
+    <string name="keyboard_theme" msgid="4909551808526178852">"עיצוב מקלדת"</string>
+    <string name="custom_input_styles_title" msgid="8429952441821251512">"סגנונות קלט מותאמים אישית"</string>
+    <string name="add_style" msgid="6163126614514489951">"הוסף סגנון"</string>
+    <string name="add" msgid="8299699805688017798">"הוסף"</string>
+    <string name="remove" msgid="4486081658752944606">"הסר"</string>
+    <string name="save" msgid="7646738597196767214">"שמור"</string>
+    <string name="subtype_locale" msgid="8576443440738143764">"שפה"</string>
+    <string name="keyboard_layout_set" msgid="4309233698194565609">"פריסה"</string>
+    <string name="custom_input_style_note_message" msgid="8826731320846363423">"יש להפעיל את סגנון הקלט המותאם אישית לפני שתוכל להשתמש בו. האם ברצונך להפעיל אותו עכשיו?"</string>
+    <string name="enable" msgid="5031294444630523247">"הפעל"</string>
+    <string name="not_now" msgid="6172462888202790482">"לא עכשיו"</string>
+    <string name="custom_input_style_already_exists" msgid="8008728952215449707">"סגנון קלט זהה כבר קיים: <xliff:g id="INPUT_STYLE_NAME">%s</xliff:g>"</string>
+    <string name="prefs_keypress_vibration_duration_settings" msgid="7918341459947439226">"משך רטט של לחיצת מקש"</string>
+    <string name="prefs_keypress_sound_volume_settings" msgid="6027007337036891623">"עוצמת קול של לחיצת מקש"</string>
+    <string name="prefs_key_longpress_timeout_settings" msgid="6102240298932897873">"השהיית לחיצה ארוכה על מקש"</string>
+    <string name="prefs_enable_emoji_alt_physical_key" msgid="5963640002335470112">"אמוג\'י בשביל מקלדת פיזית"</string>
+    <string name="prefs_enable_emoji_alt_physical_key_summary" msgid="5259484820941627827">"‏מקש Alt הפיזי מציג את לוח סמלי האמוג\'י"</string>
+    <string name="button_default" msgid="3988017840431881491">"ברירת מחדל"</string>
+    <string name="setup_welcome_title" msgid="6112821709832031715">"ברוכים הבאים אל <xliff:g id="APPLICATION_NAME">%s</xliff:g>"</string>
+    <string name="setup_welcome_additional_description" msgid="8150252008545768953">"עם הקלדה רציפה"</string>
+    <string name="setup_start_action" msgid="8936036460897347708">"תחילת העבודה"</string>
+    <string name="setup_next_action" msgid="371821437915144603">"השלב הבא"</string>
+    <string name="setup_steps_title" msgid="6400373034871816182">"הגדרת <xliff:g id="APPLICATION_NAME">%s</xliff:g>"</string>
+    <string name="setup_step1_title" msgid="3147967630253462315">"הפעל את <xliff:g id="APPLICATION_NAME">%s</xliff:g>"</string>
+    <string name="setup_step1_instruction" msgid="4295448056733329661">"סמן את \"<xliff:g id="APPLICATION_NAME">%s</xliff:g>\" בהגדרות השפה והקלט שלך. פעולה זו תאפשר לה לפעול במכשיר."</string>
+    <string name="setup_step1_finished_instruction" msgid="8701441895377434947">"האפליקציה <xliff:g id="APPLICATION_NAME">%s</xliff:g> כבר פועלת בהגדרות השפה והקלט שלך, אז השלב הזה הסתיים. ממשיכים הלאה לשלב הבא!"</string>
+    <string name="setup_step1_action" msgid="4366513534999901728">"הפעל בהגדרות"</string>
+    <string name="setup_step2_title" msgid="6860725447906690594">"עבור אל <xliff:g id="APPLICATION_NAME">%s</xliff:g>"</string>
+    <string name="setup_step2_instruction" msgid="9141481964870023336">"בשלב הבא, בחר ב-\'<xliff:g id="APPLICATION_NAME">%s</xliff:g>\' כאמצעי הקלט הפעיל להזנת טקסט."</string>
+    <string name="setup_step2_action" msgid="1660330307159824337">"החלף שיטות קלט"</string>
+    <string name="setup_step3_title" msgid="3154757183631490281">"ברכותינו, הכל מוכן!"</string>
+    <string name="setup_step3_instruction" msgid="8025981829605426000">"כעת תוכל להקליד בכל האפליקציות המועדפות עליך באמצעות <xliff:g id="APPLICATION_NAME">%s</xliff:g>."</string>
+    <string name="setup_step3_action" msgid="600879797256942259">"הגדר שפות נוספות"</string>
+    <string name="setup_finish_action" msgid="276559243409465389">"סיום"</string>
+    <string name="show_setup_wizard_icon" msgid="5008028590593710830">"הצג את סמל האפליקציה"</string>
+    <string name="show_setup_wizard_icon_summary" msgid="4119998322536880213">"הצג את סמל האפליקציה במפעיל"</string>
+    <string name="app_name" msgid="6320102637491234792">"ספק המילון"</string>
+    <string name="dictionary_provider_name" msgid="3027315045397363079">"ספק המילון"</string>
+    <string name="dictionary_service_name" msgid="6237472350693511448">"שירות מילון"</string>
+    <string name="download_description" msgid="6014835283119198591">"פרטי עדכון מילון"</string>
+    <string name="dictionary_settings_title" msgid="8091417676045693313">"תוספי מילונים"</string>
+    <string name="dictionary_settings_summary" msgid="5305694987799824349">"הגדרות עבור מילונים"</string>
+    <string name="user_dictionaries" msgid="3582332055892252845">"מילוני משתמש"</string>
+    <string name="default_user_dict_pref_name" msgid="1625055720489280530">"מילון משתמש"</string>
+    <string name="dictionary_available" msgid="4728975345815214218">"מילון זמין"</string>
+    <string name="dictionary_downloading" msgid="2982650524622620983">"מוריד כעת"</string>
+    <string name="dictionary_installed" msgid="8081558343559342962">"מותקן"</string>
+    <string name="dictionary_disabled" msgid="8950383219564621762">"מותקן, מושבת"</string>
+    <string name="cannot_connect_to_dict_service" msgid="9216933695765732398">"בעיה בהתחברות לשירות המילון"</string>
+    <string name="no_dictionaries_available" msgid="8039920716566132611">"אין מילונים זמינים"</string>
+    <string name="check_for_updates_now" msgid="8087688440916388581">"רענן"</string>
+    <string name="last_update" msgid="730467549913588780">"עודכן לאחרונה"</string>
+    <string name="message_updating" msgid="4457761393932375219">"מחפש עדכונים"</string>
+    <string name="message_loading" msgid="5638680861387748936">"טוען…"</string>
+    <string name="main_dict_description" msgid="3072821352793492143">"מילון ראשי"</string>
+    <string name="cancel" msgid="6830980399865683324">"ביטול"</string>
+    <string name="go_to_settings" msgid="3876892339342569259">"הגדרות"</string>
+    <string name="install_dict" msgid="180852772562189365">"התקן"</string>
+    <string name="cancel_download_dict" msgid="7843340278507019303">"ביטול"</string>
+    <string name="delete_dict" msgid="756853268088330054">"מחק"</string>
+    <string name="version_text" msgid="2715354215568469385">"גרסה <xliff:g id="VERSION_NUMBER">%1$s</xliff:g>"</string>
+    <string name="user_dict_settings_add_menu_title" msgid="1254195365689387076">"הוסף"</string>
+    <string name="user_dict_settings_add_dialog_title" msgid="4096700390211748168">"הוסף למילון"</string>
+    <string name="user_dict_settings_add_screen_title" msgid="5818914331629278758">"ביטוי"</string>
+    <string name="user_dict_settings_add_dialog_more_options" msgid="5671682004887093112">"עוד אפשרויות"</string>
+    <string name="user_dict_settings_add_dialog_less_options" msgid="2716586567241724126">"פחות אפשרויות"</string>
+    <string name="user_dict_settings_add_dialog_confirm" msgid="4703129507388332950">"אישור"</string>
+    <string name="user_dict_settings_add_word_option_name" msgid="6665558053408962865">"מילה:"</string>
+    <string name="user_dict_settings_add_shortcut_option_name" msgid="3094731590655523777">"קיצור דרך:"</string>
+    <string name="user_dict_settings_add_locale_option_name" msgid="4738643440987277705">"שפה:"</string>
+    <string name="user_dict_settings_add_word_hint" msgid="4902434148985906707">"הקלד מילה"</string>
+    <string name="user_dict_settings_add_shortcut_hint" msgid="2265453012555060178">"קיצור דרך אופציונלי"</string>
+    <string name="user_dict_settings_edit_dialog_title" msgid="3765774633869590352">"עריכת מילה"</string>
+    <string name="user_dict_settings_context_menu_edit_title" msgid="6812255903472456302">"עריכה"</string>
+    <string name="user_dict_settings_context_menu_delete_title" msgid="8142932447689461181">"מחק"</string>
+    <string name="user_dict_settings_empty_text" msgid="6889278304342592383">"לא מוגדרות מילים במילון המשתמש. הוסף מילה על ידי הקשה על לחצן \'הוסף\' (+)."</string>
+    <string name="user_dict_settings_all_languages" msgid="8276126583216298886">"לכל השפות"</string>
+    <string name="user_dict_settings_more_languages" msgid="7131268499685180461">"עוד שפות…"</string>
+    <string name="user_dict_settings_delete" msgid="110413335187193859">"מחק"</string>
+    <string name="user_dict_fast_scroll_alphabet" msgid="5431919401558285473">" ABCDEFGHIJKLMNOPQRSTUVWXYZ"</string>
+    <string name="settings_no_limit">ללא גבול</string>
+    <string name="abbreviation_unit_minutes"><xliff:g id="דקות">%s</xliff:g>min.</string>
+    <string name="enable_clipboard_history">הפעל את היסטוריית הלוח</string>
+    <string name="enable_clipboard_history_summary">אם מושבת, לוח מקשים ידביק את תוכן הלוח אם קיים</string>
+    <string name="clipboard_history_retention_time">שמירת זמן היסטוריה</string>
+    <string name="number_row">שורת מספרים</string>
+    <string name="number_row_summary">הצג תמיד שורת מספרים</string>
+    <string name="prefs_long_press_keyboard_to_change_lang_summary">לחיצה ארוכה על מקש הרווח תציג תפריט בחירת שיטת קלט</string>
+    <string name="prefs_resize_keyboard">אפשר שינוי גודל מקלדת</string>
+    <string name="show_hints">הצג רמזים עיקריים</string>
+    <string name="show_hints_summary">הצג רמזים בלחיצה ארוכה</string>
+    <string name="prefs_keyboard_height_scale">סולם גובה מקלדת</string>
+    <string name="theme_variant">וריאנט נושא</string>
+    <string name="key_borders">גבולות מקלדת</string>
+    <string name="day_night_mode">מצב יום/לילה אוטומטי</string>
+    <string name="amoled_mode_summary">יכול להפחית את צריכת החשמל בהתאם לטכנולוגיית המסך של המכשיר</string>
+    <string name="android_spell_checker_settings">פתח את הגדרות בודק האיות של לוח</string>
+    <string name="prefs_long_press_keyboard_to_change_lang">שנה שפת מקלדת על ידי מקש רווח</string>
+    <string name="show_emoji_key">מפתח אמוג\'י</string>
+    <string name="subtype_with_layout_bn_BD"><xliff:g id="LANGUAGE_NAME" example="Bangla">%s</xliff:g> (תווים)</string>
+    <string name="theme_family">משפחת נושא</string>
+    <string name="spell_checker_service_name">פתח את בודק האיות של הלוח</string>
+    <string name="settings_category_clipboard_history">היסטוריית הלוח</string>
+    <string name="autospace_after_punctuation">רווח אוטומטי לאחר סימני פיסוק</string>
+    <string name="subtype_no_language_colemak_dh">אלפבית (Colemak Mod-DH)</string>
+    <string name="day_night_mode_summary">המראה יעקוב אחר הגדרות המערכת</string>
+    <string name="autospace_after_punctuation_summary">הוסף רווח אוטומטי לאחר סימני פיסוק בעת הקלדת מילה חדשה</string>
+    <string name="subtype_no_language_workman">אלפבית (עובד)</string>
+    <string name="ime_settings">פתח את הגדרות לוח</string>
+    <string name="settings_category_input">קֶלֶט</string>
+    <string name="settings_category_experimental">נסיוני</string>
+    <string name="settings_category_miscellaneous">שונות</string>
+    <string name="settings_category_additional_keys">מפתחות נוספים</string>
+    <string name="settings_category_correction">תיקונים</string>
+    <string name="settings_category_suggestions">הצעות</string>
+    <string name="show_clipboard_key">לוח מקשים</string>
+    <string name="delete_swipe">מחיקת החלקה</string>
+    <string name="delete_swipe_summary">בצע החלקה על מקש המחיקה כדי לבחור ולהסיר חלקים גדולים יותר של טקסט בבת אחת</string>
+    <string name="space_trackpad">משטח עקיבה של מקש רווח</string>
+    <string name="space_trackpad_summary">החלק על מקש הרווח כדי להזיז את הסמן</string>
+    <string name="prefs_force_incognito_mode">כפה מקלדת אנונימית</string>
+    <string name="prefs_force_incognito_mode_summary">השבת למידה של מילים חדשות</string>
+    <string name="more_keys_strip_description">עוד מפתחות</string>
+    <string name="amoled_mode">רקע שחור עמוק</string>
 </resources>
