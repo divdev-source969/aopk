@@ -85,8 +85,8 @@
     <color name="sliding_key_input_preview_color_lxx_dark">#436baf</color>
     <color name="key_background_lxx_dark">#00000000</color>
     <color name="key_background_pressed_lxx_dark">#19FFFFFF</color>
-    <color name="action_key_background_lxx_dark">#5E97F6</color>
-    <color name="action_key_background_pressed_lxx_dark">#86b0f6</color>
+    <color name="action_key_background_lxx_dark">#3DFFFFFF</color>
+    <color name="action_key_background_pressed_lxx_dark">#66FFFFFF</color>
     <color name="suggested_word_background_selected_lxx_dark">#1CFFFFFF</color>
     <color name="gesture_floating_preview_color_lxx_dark">#E621272B</color>
     <color name="emoji_tab_page_indicator_background_lxx_dark">#21272B</color>

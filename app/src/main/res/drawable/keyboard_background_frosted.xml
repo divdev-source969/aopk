@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Frosted panel: translucent graphite with a soft top sheen. Blur behind it is added on Android 12+. -->
+<!-- Frosted grey glass panel. Real blur behind it on Android 12+ (set in code); translucent everywhere. -->
 <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
     <item>
         <shape android:shape="rectangle">
-            <gradient android:angle="270" android:startColor="#D92B2E33" android:endColor="#F21A1C20" />
-            <corners android:topLeftRadius="18dp" android:topRightRadius="18dp" />
+            <gradient android:angle="270" android:startColor="#B8303236" android:endColor="#C81E2024" />
+            <corners android:topLeftRadius="20dp" android:topRightRadius="20dp" />
         </shape>
     </item>
-    <item android:top="0dp">
+    <item>
         <shape android:shape="rectangle">
-            <gradient android:angle="270" android:startColor="#1FFFFFFF" android:endColor="#00FFFFFF" />
-            <corners android:topLeftRadius="18dp" android:topRightRadius="18dp" />
+            <gradient android:angle="270" android:startColor="#24FFFFFF" android:endColor="#00FFFFFF" />
+            <corners android:topLeftRadius="20dp" android:topRightRadius="20dp" />
         </shape>
     </item>
 </layer-list>
